@@ -1,0 +1,192 @@
+{
+ "missing_reason_totals_in_model_features": {
+  "test684": {
+   "excluded_row": 0,
+   "extraction_failure": 0,
+   "structural_metric_undefined": 2,
+   "structural_no_changed_js": 1785,
+   "structural_no_js_new": 308,
+   "structural_no_js_old": 56,
+   "structural_no_js_package": 308,
+   "structural_ref_unresolvable": 5
+  },
+  "train_dev5338": {
+   "excluded_row": 0,
+   "extraction_failure": 12,
+   "structural_metric_undefined": 20,
+   "structural_no_changed_js": 4333,
+   "structural_no_js_new": 1078,
+   "structural_no_js_old": 1365,
+   "structural_no_js_package": 1078,
+   "structural_ref_unresolvable": 11
+  },
+  "train_excluded_clipper6": {
+   "excluded_row": 36,
+   "extraction_failure": 0,
+   "structural_metric_undefined": 0,
+   "structural_no_changed_js": 0,
+   "structural_no_js_new": 0,
+   "structural_no_js_old": 0,
+   "structural_no_js_package": 0,
+   "structural_ref_unresolvable": 0
+  }
+ },
+ "unexpected_cells": 0,
+ "extraction_failure_rows": [
+  [
+   "nestjs-grpc",
+   "1.3.11",
+   "1.4.0",
+   "train_dev5338",
+   "hard_benign"
+  ],
+  [
+   "@camstack/addon-decoder-ffmpeg",
+   "0.1.11",
+   "0.1.12",
+   "train_dev5338",
+   "hard_benign"
+  ]
+ ],
+ "no_js_change_share": {
+  "test684|benign": {
+   "n": 166,
+   "of": 400,
+   "share": 0.415
+  },
+  "test684|hard_benign": {
+   "n": 20,
+   "of": 60,
+   "share": 0.3333
+  },
+  "test684|malicious": {
+   "n": 113,
+   "of": 224,
+   "share": 0.5045
+  },
+  "train_dev5338|benign": {
+   "n": 594,
+   "of": 1600,
+   "share": 0.3713
+  },
+  "train_dev5338|hard_benign": {
+   "n": 75,
+   "of": 239,
+   "share": 0.3138
+  },
+  "train_dev5338|malicious": {
+   "n": 104,
+   "of": 3499,
+   "share": 0.0297
+  },
+  "train_excluded_clipper6|malicious": {
+   "n": 0,
+   "of": 6,
+   "share": 0.0
+  }
+ },
+ "reconciliation_all_match": true,
+ "cells_each_have_exactly_one_reason": true,
+ "row_patterns_exclusive_totals": {
+  "test684": {
+   "excluded_row": 0,
+   "extraction_failure": 0,
+   "structural_metric_undefined": 0,
+   "structural_metric_undefined+structural_no_changed_js": 1,
+   "structural_no_changed_js": 253,
+   "structural_no_changed_js+structural_ref_unresolvable": 1,
+   "structural_no_js_new+structural_no_js_package": 44,
+   "structural_no_js_new+structural_no_js_package+structural_ref_unresolvable": 0,
+   "structural_no_js_old": 8,
+   "structural_ref_unresolvable": 4
+  },
+  "train_dev5338": {
+   "excluded_row": 0,
+   "extraction_failure": 2,
+   "structural_metric_undefined": 13,
+   "structural_metric_undefined+structural_no_changed_js": 2,
+   "structural_no_changed_js": 615,
+   "structural_no_changed_js+structural_ref_unresolvable": 2,
+   "structural_no_js_new+structural_no_js_package": 153,
+   "structural_no_js_new+structural_no_js_package+structural_ref_unresolvable": 1,
+   "structural_no_js_old": 195,
+   "structural_ref_unresolvable": 8
+  },
+  "train_excluded_clipper6": {
+   "excluded_row": 6,
+   "extraction_failure": 0,
+   "structural_metric_undefined": 0,
+   "structural_metric_undefined+structural_no_changed_js": 0,
+   "structural_no_changed_js": 0,
+   "structural_no_changed_js+structural_ref_unresolvable": 0,
+   "structural_no_js_new+structural_no_js_package": 0,
+   "structural_no_js_new+structural_no_js_package+structural_ref_unresolvable": 0,
+   "structural_no_js_old": 0,
+   "structural_ref_unresolvable": 0
+  }
+ },
+ "scope": {
+  "analysed_rows_total": 6028,
+  "train_dev5338": 5338,
+  "test684": 684,
+  "excluded_clipper6_not_in_dev": 6,
+  "dev_D06_era_rows_eligible_for_fit_or_calibration": 2767,
+  "dev_D06_era_by_class": {
+   "benign": 1600,
+   "malicious": 928,
+   "hard_benign": 239
+  },
+  "dev_new_era_malicious_validation_only": 2571,
+  "note": "D06 condition: models fit only on D06-era fit rows; calibration is normal-only (all normals are D06 era); new D08 malicious rows enter only as Validation; Test only as final evaluation."
+ },
+ "x1_blank_cells_by_set": {
+  "installHookNewProgramCount": {
+   "train_dev5338": 2,
+   "train_excluded_clipper6": 6,
+   "test684": 0
+  },
+  "installHookArgsChanged": {
+   "train_dev5338": 2,
+   "train_excluded_clipper6": 6,
+   "test684": 0
+  },
+  "installHookRefFileChanged": {
+   "train_dev5338": 13,
+   "train_excluded_clipper6": 6,
+   "test684": 5
+  },
+  "installHookNewExternalExecCount": {
+   "train_dev5338": 2,
+   "train_excluded_clipper6": 6,
+   "test684": 0
+  },
+  "addedProcExecCallCount": {
+   "train_dev5338": 2,
+   "train_excluded_clipper6": 6,
+   "test684": 0
+  },
+  "addedNetworkCallCount": {
+   "train_dev5338": 2,
+   "train_excluded_clipper6": 6,
+   "test684": 0
+  }
+ },
+ "plan_group_prevalence_existing_normals": {
+  "A_interval_only": {
+   "n": 434,
+   "share": 0.1888
+  },
+  "B_pattern_only": {
+   "n": 12,
+   "share": 0.0052
+  },
+  "C_both": {
+   "n": 2,
+   "share": 0.0009
+  },
+  "D_neither": {
+   "n": 1851,
+   "share": 0.8051
+  }
+ }
+}

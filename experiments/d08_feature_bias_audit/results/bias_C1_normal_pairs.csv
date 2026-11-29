@@ -1,0 +1,15 @@
+package,old_version,new_version,set,class,updateType,interval_days
+@aws-amplify/geo,3.0.67,3.0.68,train_dev5338,benign,patch,10.789111562499999
+currently-unhandled,0.4.0,0.4.1,train_dev5338,benign,patch,0.02526982638888889
+eslint-config-love,86.1.0,86.1.1,train_dev5338,benign,patch,0.08251439814814815
+callbag-from-promise,1.1.0,1.2.0,train_dev5338,benign,minor,88.00098708333333
+@ljharb/through,2.3.10,2.3.11,train_dev5338,benign,patch,0.4046566087962963
+@apollographql/graphql-language-service-parser,2.0.0,2.0.1,train_dev5338,benign,patch,0.006038761574074074
+@cordova/eslint-config,4.0.0,5.0.0,train_dev5338,benign,major,444.26991328703707
+@lilsnibbi/logger,1.1.1,1.2.0,train_dev5338,benign,minor,18.005063749999998
+@aws-sdk/s3-presigned-post,3.282.0,3.284.0,train_dev5338,benign,minor,1.9819370717592595
+@types/babel__template,7.0.0,7.0.1,train_dev5338,benign,patch,113.0200467824074
+@lumen5/beamcoder,0.0.4,0.0.12,train_dev5338,hard_benign,patch,61.08761732638889
+@node-rs/helper,0.1.1,0.1.2,test684,benign,patch,0.0568546875
+micromark-build,2.0.0,2.0.1,test684,benign,patch,0.6731246064814815
+@types/hapi-auth-bearer-token,6.1.6,6.1.7,test684,benign,patch,7.379345937499999

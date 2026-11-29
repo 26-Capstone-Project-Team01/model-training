@@ -1,0 +1,481 @@
+set,condition,in_condition,class,model,target_fpr,n,flagged_mean,rate_mean
+test684,C1_ndc1_nojs_noinstall(requested),False,all_normal,A_full28_noObfNew,0.01,457,2.0,0.00437636761487965
+test684,C1_ndc1_nojs_noinstall(requested),False,all_normal,A_full28_noObfNew,0.03,457,14.5,0.03172866520787746
+test684,C1_ndc1_nojs_noinstall(requested),False,all_normal,A_full28_noObfNew,0.05,457,26.0,0.05689277899343545
+test684,C1_ndc1_nojs_noinstall(requested),False,all_normal,B_no_interval27,0.01,457,2.5,0.005470459518599562
+test684,C1_ndc1_nojs_noinstall(requested),False,all_normal,B_no_interval27,0.03,457,6.5,0.014223194748358862
+test684,C1_ndc1_nojs_noinstall(requested),False,all_normal,B_no_interval27,0.05,457,10.5,0.022975929978118162
+test684,C1_ndc1_nojs_noinstall(requested),False,benign,A_full28_noObfNew,0.01,397,2.0,0.005037783375314861
+test684,C1_ndc1_nojs_noinstall(requested),False,benign,A_full28_noObfNew,0.03,397,10.0,0.025188916876574305
+test684,C1_ndc1_nojs_noinstall(requested),False,benign,A_full28_noObfNew,0.05,397,17.5,0.04408060453400504
+test684,C1_ndc1_nojs_noinstall(requested),False,benign,B_no_interval27,0.01,397,2.0,0.005037783375314861
+test684,C1_ndc1_nojs_noinstall(requested),False,benign,B_no_interval27,0.03,397,4.5,0.01133501259445844
+test684,C1_ndc1_nojs_noinstall(requested),False,benign,B_no_interval27,0.05,397,7.5,0.018891687657430732
+test684,C1_ndc1_nojs_noinstall(requested),False,hard_benign,A_full28_noObfNew,0.01,60,0.0,0.0
+test684,C1_ndc1_nojs_noinstall(requested),False,hard_benign,A_full28_noObfNew,0.03,60,4.5,0.07500000000000001
+test684,C1_ndc1_nojs_noinstall(requested),False,hard_benign,A_full28_noObfNew,0.05,60,8.5,0.14166666666666666
+test684,C1_ndc1_nojs_noinstall(requested),False,hard_benign,B_no_interval27,0.01,60,0.5,0.008333333333333333
+test684,C1_ndc1_nojs_noinstall(requested),False,hard_benign,B_no_interval27,0.03,60,2.0,0.03333333333333333
+test684,C1_ndc1_nojs_noinstall(requested),False,hard_benign,B_no_interval27,0.05,60,3.0,0.05
+test684,C1_ndc1_nojs_noinstall(requested),False,malicious,A_full28_noObfNew,0.01,111,68.5,0.6171171171171171
+test684,C1_ndc1_nojs_noinstall(requested),False,malicious,A_full28_noObfNew,0.03,111,105.0,0.9459459459459459
+test684,C1_ndc1_nojs_noinstall(requested),False,malicious,A_full28_noObfNew,0.05,111,106.0,0.954954954954955
+test684,C1_ndc1_nojs_noinstall(requested),False,malicious,B_no_interval27,0.01,111,75.5,0.6801801801801801
+test684,C1_ndc1_nojs_noinstall(requested),False,malicious,B_no_interval27,0.03,111,97.5,0.8783783783783783
+test684,C1_ndc1_nojs_noinstall(requested),False,malicious,B_no_interval27,0.05,111,98.0,0.8828828828828829
+test684,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,A_full28_noObfNew,0.01,6,0.5,0.08333333333333333
+test684,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,A_full28_noObfNew,0.03,6,3.0,0.5
+test684,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,A_full28_noObfNew,0.05,6,3.0,0.5
+test684,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,B_no_interval27,0.01,6,0.0,0.0
+test684,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,B_no_interval27,0.03,6,0.0,0.0
+test684,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,B_no_interval27,0.05,6,0.0,0.0
+test684,C1_ndc1_nojs_noinstall(requested),True,all_normal,A_full28_noObfNew,0.01,3,0.0,0.0
+test684,C1_ndc1_nojs_noinstall(requested),True,all_normal,A_full28_noObfNew,0.03,3,0.5,0.16666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,all_normal,A_full28_noObfNew,0.05,3,1.0,0.3333333333333333
+test684,C1_ndc1_nojs_noinstall(requested),True,all_normal,B_no_interval27,0.01,3,2.0,0.6666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,all_normal,B_no_interval27,0.03,3,2.0,0.6666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,all_normal,B_no_interval27,0.05,3,2.0,0.6666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,benign,A_full28_noObfNew,0.01,3,0.0,0.0
+test684,C1_ndc1_nojs_noinstall(requested),True,benign,A_full28_noObfNew,0.03,3,0.5,0.16666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,benign,A_full28_noObfNew,0.05,3,1.0,0.3333333333333333
+test684,C1_ndc1_nojs_noinstall(requested),True,benign,B_no_interval27,0.01,3,2.0,0.6666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,benign,B_no_interval27,0.03,3,2.0,0.6666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,benign,B_no_interval27,0.05,3,2.0,0.6666666666666666
+test684,C1_ndc1_nojs_noinstall(requested),True,hard_benign,A_full28_noObfNew,0.01,0,0.0,
+test684,C1_ndc1_nojs_noinstall(requested),True,hard_benign,A_full28_noObfNew,0.03,0,0.0,
+test684,C1_ndc1_nojs_noinstall(requested),True,hard_benign,A_full28_noObfNew,0.05,0,0.0,
+test684,C1_ndc1_nojs_noinstall(requested),True,hard_benign,B_no_interval27,0.01,0,0.0,
+test684,C1_ndc1_nojs_noinstall(requested),True,hard_benign,B_no_interval27,0.03,0,0.0,
+test684,C1_ndc1_nojs_noinstall(requested),True,hard_benign,B_no_interval27,0.05,0,0.0,
+test684,C1_ndc1_nojs_noinstall(requested),True,malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C1_ndc1_nojs_noinstall(requested),True,malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C1_ndc1_nojs_noinstall(requested),True,malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C1_ndc1_nojs_noinstall(requested),True,malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C1_ndc1_nojs_noinstall(requested),True,malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C1_ndc1_nojs_noinstall(requested),True,malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+test684,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,A_full28_noObfNew,0.01,455,2.0,0.004395604395604396
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,A_full28_noObfNew,0.03,455,14.5,0.031868131868131866
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,A_full28_noObfNew,0.05,455,26.0,0.05714285714285714
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,B_no_interval27,0.01,455,2.5,0.005494505494505494
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,B_no_interval27,0.03,455,6.5,0.014285714285714287
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,B_no_interval27,0.05,455,9.5,0.02087912087912088
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,A_full28_noObfNew,0.01,395,2.0,0.005063291139240506
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,A_full28_noObfNew,0.03,395,10.0,0.02531645569620253
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,A_full28_noObfNew,0.05,395,17.5,0.04430379746835443
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,B_no_interval27,0.01,395,2.0,0.005063291139240506
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,B_no_interval27,0.03,395,4.5,0.01139240506329114
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,B_no_interval27,0.05,395,6.5,0.016455696202531647
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,A_full28_noObfNew,0.01,60,0.0,0.0
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,A_full28_noObfNew,0.03,60,4.5,0.07500000000000001
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,A_full28_noObfNew,0.05,60,8.5,0.14166666666666666
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,B_no_interval27,0.01,60,0.5,0.008333333333333333
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,B_no_interval27,0.03,60,2.0,0.03333333333333333
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,B_no_interval27,0.05,60,3.0,0.05
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,A_full28_noObfNew,0.01,111,68.5,0.6171171171171171
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,A_full28_noObfNew,0.03,111,105.0,0.9459459459459459
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,A_full28_noObfNew,0.05,111,106.0,0.954954954954955
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,B_no_interval27,0.01,111,75.5,0.6801801801801801
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,B_no_interval27,0.03,111,97.5,0.8783783783783783
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,B_no_interval27,0.05,111,98.0,0.8828828828828829
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,A_full28_noObfNew,0.01,6,0.5,0.08333333333333333
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,A_full28_noObfNew,0.03,6,3.0,0.5
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,A_full28_noObfNew,0.05,6,3.0,0.5
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,B_no_interval27,0.01,6,0.0,0.0
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,B_no_interval27,0.03,6,0.0,0.0
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,B_no_interval27,0.05,6,0.0,0.0
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,A_full28_noObfNew,0.01,5,0.0,0.0
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,A_full28_noObfNew,0.03,5,0.5,0.1
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,A_full28_noObfNew,0.05,5,1.0,0.2
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,B_no_interval27,0.01,5,2.0,0.4
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,B_no_interval27,0.03,5,2.0,0.4
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,B_no_interval27,0.05,5,3.0,0.6000000000000001
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,A_full28_noObfNew,0.01,5,0.0,0.0
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,A_full28_noObfNew,0.03,5,0.5,0.1
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,A_full28_noObfNew,0.05,5,1.0,0.2
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,B_no_interval27,0.01,5,2.0,0.4
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,B_no_interval27,0.03,5,2.0,0.4
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,B_no_interval27,0.05,5,3.0,0.6000000000000001
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,A_full28_noObfNew,0.01,0,0.0,
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,A_full28_noObfNew,0.03,0,0.0,
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,A_full28_noObfNew,0.05,0,0.0,
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,B_no_interval27,0.01,0,0.0,
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,B_no_interval27,0.03,0,0.0,
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,B_no_interval27,0.05,0,0.0,
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,A_full28_noObfNew,0.01,457,2.0,0.00437636761487965
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,A_full28_noObfNew,0.03,457,14.5,0.03172866520787746
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,A_full28_noObfNew,0.05,457,26.0,0.05689277899343545
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,B_no_interval27,0.01,457,2.5,0.005470459518599562
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,B_no_interval27,0.03,457,6.5,0.014223194748358862
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,B_no_interval27,0.05,457,10.5,0.022975929978118162
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,A_full28_noObfNew,0.01,397,2.0,0.005037783375314861
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,A_full28_noObfNew,0.03,397,10.0,0.025188916876574305
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,A_full28_noObfNew,0.05,397,17.5,0.04408060453400504
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,B_no_interval27,0.01,397,2.0,0.005037783375314861
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,B_no_interval27,0.03,397,4.5,0.01133501259445844
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,B_no_interval27,0.05,397,7.5,0.018891687657430732
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,A_full28_noObfNew,0.01,60,0.0,0.0
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,A_full28_noObfNew,0.03,60,4.5,0.07500000000000001
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,A_full28_noObfNew,0.05,60,8.5,0.14166666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,B_no_interval27,0.01,60,0.5,0.008333333333333333
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,B_no_interval27,0.03,60,2.0,0.03333333333333333
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,B_no_interval27,0.05,60,3.0,0.05
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,A_full28_noObfNew,0.01,111,68.5,0.6171171171171171
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,A_full28_noObfNew,0.03,111,105.0,0.9459459459459459
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,A_full28_noObfNew,0.05,111,106.0,0.954954954954955
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,B_no_interval27,0.01,111,75.5,0.6801801801801801
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,B_no_interval27,0.03,111,97.5,0.8783783783783783
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,B_no_interval27,0.05,111,98.0,0.8828828828828829
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,A_full28_noObfNew,0.01,6,0.5,0.08333333333333333
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,A_full28_noObfNew,0.03,6,3.0,0.5
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,A_full28_noObfNew,0.05,6,3.0,0.5
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,B_no_interval27,0.01,6,0.0,0.0
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,B_no_interval27,0.03,6,0.0,0.0
+test684,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,B_no_interval27,0.05,6,0.0,0.0
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,A_full28_noObfNew,0.01,3,0.0,0.0
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,A_full28_noObfNew,0.03,3,0.5,0.16666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,A_full28_noObfNew,0.05,3,1.0,0.3333333333333333
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,B_no_interval27,0.01,3,2.0,0.6666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,B_no_interval27,0.03,3,2.0,0.6666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,B_no_interval27,0.05,3,2.0,0.6666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,A_full28_noObfNew,0.01,3,0.0,0.0
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,A_full28_noObfNew,0.03,3,0.5,0.16666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,A_full28_noObfNew,0.05,3,1.0,0.3333333333333333
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,B_no_interval27,0.01,3,2.0,0.6666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,B_no_interval27,0.03,3,2.0,0.6666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,B_no_interval27,0.05,3,2.0,0.6666666666666666
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,A_full28_noObfNew,0.01,0,0.0,
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,A_full28_noObfNew,0.03,0,0.0,
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,A_full28_noObfNew,0.05,0,0.0,
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,B_no_interval27,0.01,0,0.0,
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,B_no_interval27,0.03,0,0.0,
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,B_no_interval27,0.05,0,0.0,
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+test684,C4_ndc_ge1_nojs,False,all_normal,A_full28_noObfNew,0.01,454,2.0,0.004405286343612335
+test684,C4_ndc_ge1_nojs,False,all_normal,A_full28_noObfNew,0.03,454,14.5,0.031938325991189426
+test684,C4_ndc_ge1_nojs,False,all_normal,A_full28_noObfNew,0.05,454,26.0,0.05726872246696035
+test684,C4_ndc_ge1_nojs,False,all_normal,B_no_interval27,0.01,454,2.5,0.005506607929515419
+test684,C4_ndc_ge1_nojs,False,all_normal,B_no_interval27,0.03,454,6.5,0.014317180616740088
+test684,C4_ndc_ge1_nojs,False,all_normal,B_no_interval27,0.05,454,9.5,0.020925110132158593
+test684,C4_ndc_ge1_nojs,False,benign,A_full28_noObfNew,0.01,395,2.0,0.005063291139240506
+test684,C4_ndc_ge1_nojs,False,benign,A_full28_noObfNew,0.03,395,10.0,0.02531645569620253
+test684,C4_ndc_ge1_nojs,False,benign,A_full28_noObfNew,0.05,395,17.5,0.04430379746835443
+test684,C4_ndc_ge1_nojs,False,benign,B_no_interval27,0.01,395,2.0,0.005063291139240506
+test684,C4_ndc_ge1_nojs,False,benign,B_no_interval27,0.03,395,4.5,0.01139240506329114
+test684,C4_ndc_ge1_nojs,False,benign,B_no_interval27,0.05,395,6.5,0.016455696202531647
+test684,C4_ndc_ge1_nojs,False,hard_benign,A_full28_noObfNew,0.01,59,0.0,0.0
+test684,C4_ndc_ge1_nojs,False,hard_benign,A_full28_noObfNew,0.03,59,4.5,0.07627118644067797
+test684,C4_ndc_ge1_nojs,False,hard_benign,A_full28_noObfNew,0.05,59,8.5,0.1440677966101695
+test684,C4_ndc_ge1_nojs,False,hard_benign,B_no_interval27,0.01,59,0.5,0.00847457627118644
+test684,C4_ndc_ge1_nojs,False,hard_benign,B_no_interval27,0.03,59,2.0,0.03389830508474576
+test684,C4_ndc_ge1_nojs,False,hard_benign,B_no_interval27,0.05,59,3.0,0.05084745762711865
+test684,C4_ndc_ge1_nojs,False,malicious,A_full28_noObfNew,0.01,111,68.5,0.6171171171171171
+test684,C4_ndc_ge1_nojs,False,malicious,A_full28_noObfNew,0.03,111,105.0,0.9459459459459459
+test684,C4_ndc_ge1_nojs,False,malicious,A_full28_noObfNew,0.05,111,106.0,0.954954954954955
+test684,C4_ndc_ge1_nojs,False,malicious,B_no_interval27,0.01,111,75.5,0.6801801801801801
+test684,C4_ndc_ge1_nojs,False,malicious,B_no_interval27,0.03,111,97.5,0.8783783783783783
+test684,C4_ndc_ge1_nojs,False,malicious,B_no_interval27,0.05,111,98.0,0.8828828828828829
+test684,C4_ndc_ge1_nojs,False,mastra_malicious,A_full28_noObfNew,0.01,6,0.5,0.08333333333333333
+test684,C4_ndc_ge1_nojs,False,mastra_malicious,A_full28_noObfNew,0.03,6,3.0,0.5
+test684,C4_ndc_ge1_nojs,False,mastra_malicious,A_full28_noObfNew,0.05,6,3.0,0.5
+test684,C4_ndc_ge1_nojs,False,mastra_malicious,B_no_interval27,0.01,6,0.0,0.0
+test684,C4_ndc_ge1_nojs,False,mastra_malicious,B_no_interval27,0.03,6,0.0,0.0
+test684,C4_ndc_ge1_nojs,False,mastra_malicious,B_no_interval27,0.05,6,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,all_normal,A_full28_noObfNew,0.01,6,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,all_normal,A_full28_noObfNew,0.03,6,0.5,0.08333333333333333
+test684,C4_ndc_ge1_nojs,True,all_normal,A_full28_noObfNew,0.05,6,1.0,0.16666666666666666
+test684,C4_ndc_ge1_nojs,True,all_normal,B_no_interval27,0.01,6,2.0,0.3333333333333333
+test684,C4_ndc_ge1_nojs,True,all_normal,B_no_interval27,0.03,6,2.0,0.3333333333333333
+test684,C4_ndc_ge1_nojs,True,all_normal,B_no_interval27,0.05,6,3.0,0.5
+test684,C4_ndc_ge1_nojs,True,benign,A_full28_noObfNew,0.01,5,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,benign,A_full28_noObfNew,0.03,5,0.5,0.1
+test684,C4_ndc_ge1_nojs,True,benign,A_full28_noObfNew,0.05,5,1.0,0.2
+test684,C4_ndc_ge1_nojs,True,benign,B_no_interval27,0.01,5,2.0,0.4
+test684,C4_ndc_ge1_nojs,True,benign,B_no_interval27,0.03,5,2.0,0.4
+test684,C4_ndc_ge1_nojs,True,benign,B_no_interval27,0.05,5,3.0,0.6000000000000001
+test684,C4_ndc_ge1_nojs,True,hard_benign,A_full28_noObfNew,0.01,1,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,hard_benign,A_full28_noObfNew,0.03,1,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,hard_benign,A_full28_noObfNew,0.05,1,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,hard_benign,B_no_interval27,0.01,1,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,hard_benign,B_no_interval27,0.03,1,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,hard_benign,B_no_interval27,0.05,1,0.0,0.0
+test684,C4_ndc_ge1_nojs,True,malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C4_ndc_ge1_nojs,True,malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C4_ndc_ge1_nojs,True,malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C4_ndc_ge1_nojs,True,malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C4_ndc_ge1_nojs,True,malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C4_ndc_ge1_nojs,True,malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+test684,C4_ndc_ge1_nojs,True,mastra_malicious,A_full28_noObfNew,0.01,113,76.5,0.6769911504424779
+test684,C4_ndc_ge1_nojs,True,mastra_malicious,A_full28_noObfNew,0.03,113,109.5,0.9690265486725664
+test684,C4_ndc_ge1_nojs,True,mastra_malicious,A_full28_noObfNew,0.05,113,112.5,0.995575221238938
+test684,C4_ndc_ge1_nojs,True,mastra_malicious,B_no_interval27,0.01,113,109.0,0.9646017699115044
+test684,C4_ndc_ge1_nojs,True,mastra_malicious,B_no_interval27,0.03,113,112.0,0.9911504424778761
+test684,C4_ndc_ge1_nojs,True,mastra_malicious,B_no_interval27,0.05,113,112.0,0.9911504424778761
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,all_normal,A_full28_noObfNew,0.01,1828,13.5,0.007385120350109409
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,all_normal,A_full28_noObfNew,0.03,1828,62.0,0.03391684901531729
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,all_normal,A_full28_noObfNew,0.05,1828,94.5,0.05169584245076586
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,all_normal,B_no_interval27,0.01,1828,7.5,0.004102844638949671
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,all_normal,B_no_interval27,0.03,1828,41.5,0.022702407002188184
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,all_normal,B_no_interval27,0.05,1828,47.5,0.025984682713347924
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,benign,A_full28_noObfNew,0.01,1590,6.0,0.0037735849056603774
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,benign,A_full28_noObfNew,0.03,1590,34.5,0.02169811320754717
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,benign,A_full28_noObfNew,0.05,1590,58.0,0.03647798742138365
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,benign,B_no_interval27,0.01,1590,3.0,0.0018867924528301887
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,benign,B_no_interval27,0.03,1590,22.0,0.013836477987421384
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,benign,B_no_interval27,0.05,1590,27.0,0.016981132075471698
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,hard_benign,A_full28_noObfNew,0.01,238,7.5,0.031512605042016806
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,hard_benign,A_full28_noObfNew,0.03,238,27.5,0.11554621848739496
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,hard_benign,A_full28_noObfNew,0.05,238,36.5,0.15336134453781514
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,hard_benign,B_no_interval27,0.01,238,4.5,0.018907563025210086
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,hard_benign,B_no_interval27,0.03,238,19.5,0.0819327731092437
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,hard_benign,B_no_interval27,0.05,238,20.5,0.0861344537815126
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,malicious,A_full28_noObfNew,0.01,3493,3266.5,0.9351560263383911
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,malicious,A_full28_noObfNew,0.03,3493,3347.0,0.9582021185227598
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,malicious,A_full28_noObfNew,0.05,3493,3376.0,0.9665044374463212
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,malicious,B_no_interval27,0.01,3493,3255.0,0.9318637274549098
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,malicious,B_no_interval27,0.03,3493,3349.5,0.9589178356713427
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,malicious,B_no_interval27,0.05,3493,3354.5,0.9603492699685084
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),False,mastra_malicious,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,all_normal,A_full28_noObfNew,0.01,11,3.5,0.3181818181818182
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,all_normal,A_full28_noObfNew,0.03,11,5.0,0.45454545454545453
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,all_normal,A_full28_noObfNew,0.05,11,7.5,0.6818181818181819
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,all_normal,B_no_interval27,0.01,11,4.5,0.40909090909090906
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,all_normal,B_no_interval27,0.03,11,9.0,0.8181818181818182
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,all_normal,B_no_interval27,0.05,11,9.0,0.8181818181818182
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,benign,A_full28_noObfNew,0.01,10,2.5,0.25
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,benign,A_full28_noObfNew,0.03,10,4.0,0.4
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,benign,A_full28_noObfNew,0.05,10,6.5,0.6499999999999999
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,benign,B_no_interval27,0.01,10,4.5,0.44999999999999996
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,benign,B_no_interval27,0.03,10,8.0,0.8
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,benign,B_no_interval27,0.05,10,8.0,0.8
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,hard_benign,A_full28_noObfNew,0.01,1,1.0,1.0
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,hard_benign,A_full28_noObfNew,0.03,1,1.0,1.0
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,hard_benign,A_full28_noObfNew,0.05,1,1.0,1.0
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,hard_benign,B_no_interval27,0.01,1,0.0,0.0
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,hard_benign,B_no_interval27,0.03,1,1.0,1.0
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,hard_benign,B_no_interval27,0.05,1,1.0,1.0
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,malicious,A_full28_noObfNew,0.01,6,0.0,0.0
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,malicious,A_full28_noObfNew,0.03,6,0.5,0.08333333333333333
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,malicious,A_full28_noObfNew,0.05,6,1.5,0.25
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,malicious,B_no_interval27,0.01,6,2.0,0.3333333333333333
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,malicious,B_no_interval27,0.03,6,5.0,0.8333333333333334
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,malicious,B_no_interval27,0.05,6,5.0,0.8333333333333334
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C1_ndc1_nojs_noinstall(requested),True,mastra_malicious,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,A_full28_noObfNew,0.01,1824,12.0,0.006578947368421052
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,A_full28_noObfNew,0.03,1824,60.0,0.03289473684210526
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,A_full28_noObfNew,0.05,1824,92.5,0.05071271929824561
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,B_no_interval27,0.01,1824,7.5,0.004111842105263158
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,B_no_interval27,0.03,1824,39.0,0.02138157894736842
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,all_normal,B_no_interval27,0.05,1824,45.0,0.024671052631578948
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,A_full28_noObfNew,0.01,1587,5.5,0.003465658475110271
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,A_full28_noObfNew,0.03,1587,33.5,0.02110901071203529
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,A_full28_noObfNew,0.05,1587,57.0,0.03591682419659735
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,B_no_interval27,0.01,1587,3.0,0.001890359168241966
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,B_no_interval27,0.03,1587,20.5,0.0129174543163201
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,benign,B_no_interval27,0.05,1587,25.5,0.01606805293005671
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,A_full28_noObfNew,0.01,237,6.5,0.02742616033755274
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,A_full28_noObfNew,0.03,237,26.5,0.11181434599156118
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,A_full28_noObfNew,0.05,237,35.5,0.14978902953586498
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,B_no_interval27,0.01,237,4.5,0.0189873417721519
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,B_no_interval27,0.03,237,18.5,0.07805907172995781
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,hard_benign,B_no_interval27,0.05,237,19.5,0.08227848101265822
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,A_full28_noObfNew,0.01,3493,3266.5,0.9351560263383911
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,A_full28_noObfNew,0.03,3493,3347.0,0.9582021185227598
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,A_full28_noObfNew,0.05,3493,3376.0,0.9665044374463212
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,B_no_interval27,0.01,3493,3255.0,0.9318637274549098
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,B_no_interval27,0.03,3493,3349.5,0.9589178356713427
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,malicious,B_no_interval27,0.05,3493,3354.5,0.9603492699685084
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),False,mastra_malicious,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,A_full28_noObfNew,0.01,15,5.0,0.3333333333333333
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,A_full28_noObfNew,0.03,15,7.0,0.4666666666666667
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,A_full28_noObfNew,0.05,15,9.5,0.6333333333333333
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,B_no_interval27,0.01,15,4.5,0.30000000000000004
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,B_no_interval27,0.03,15,11.5,0.7666666666666666
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,all_normal,B_no_interval27,0.05,15,11.5,0.7666666666666666
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,A_full28_noObfNew,0.01,13,3.0,0.23076923076923078
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,A_full28_noObfNew,0.03,13,5.0,0.38461538461538464
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,A_full28_noObfNew,0.05,13,7.5,0.5769230769230769
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,B_no_interval27,0.01,13,4.5,0.34615384615384615
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,B_no_interval27,0.03,13,9.5,0.7307692307692308
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,benign,B_no_interval27,0.05,13,9.5,0.7307692307692308
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,A_full28_noObfNew,0.01,2,2.0,1.0
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,A_full28_noObfNew,0.03,2,2.0,1.0
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,A_full28_noObfNew,0.05,2,2.0,1.0
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,B_no_interval27,0.01,2,0.0,0.0
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,B_no_interval27,0.03,2,2.0,1.0
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,hard_benign,B_no_interval27,0.05,2,2.0,1.0
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,A_full28_noObfNew,0.01,6,0.0,0.0
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,A_full28_noObfNew,0.03,6,0.5,0.08333333333333333
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,A_full28_noObfNew,0.05,6,1.5,0.25
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,B_no_interval27,0.01,6,2.0,0.3333333333333333
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,B_no_interval27,0.03,6,5.0,0.8333333333333334
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,malicious,B_no_interval27,0.05,6,5.0,0.8333333333333334
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C2_ndc_ge1_nojs_noinstall(C5 mtype rule),True,mastra_malicious,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,A_full28_noObfNew,0.01,1830,14.5,0.007923497267759563
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,A_full28_noObfNew,0.03,1830,63.0,0.03442622950819672
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,A_full28_noObfNew,0.05,1830,96.0,0.05245901639344262
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,B_no_interval27,0.01,1830,7.5,0.004098360655737705
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,B_no_interval27,0.03,1830,42.5,0.023224043715846993
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,all_normal,B_no_interval27,0.05,1830,48.5,0.026502732240437157
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,A_full28_noObfNew,0.01,1591,6.0,0.003771213073538655
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,A_full28_noObfNew,0.03,1591,34.5,0.021684475172847266
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,A_full28_noObfNew,0.05,1591,58.5,0.036769327467001886
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,B_no_interval27,0.01,1591,3.0,0.0018856065367693275
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,B_no_interval27,0.03,1591,22.0,0.013827781269641735
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,benign,B_no_interval27,0.05,1591,27.0,0.01697045883092395
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,A_full28_noObfNew,0.01,239,8.5,0.03556485355648535
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,A_full28_noObfNew,0.03,239,28.5,0.1192468619246862
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,A_full28_noObfNew,0.05,239,37.5,0.15690376569037656
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,B_no_interval27,0.01,239,4.5,0.01882845188284519
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,B_no_interval27,0.03,239,20.5,0.08577405857740586
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,hard_benign,B_no_interval27,0.05,239,21.5,0.0899581589958159
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,A_full28_noObfNew,0.01,3493,3266.5,0.9351560263383911
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,A_full28_noObfNew,0.03,3493,3347.0,0.9582021185227598
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,A_full28_noObfNew,0.05,3493,3376.0,0.9665044374463212
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,B_no_interval27,0.01,3493,3255.0,0.9318637274549098
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,B_no_interval27,0.03,3493,3349.5,0.9589178356713427
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,malicious,B_no_interval27,0.05,3493,3354.5,0.9603492699685084
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,False,mastra_malicious,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,A_full28_noObfNew,0.01,9,2.5,0.2777777777777778
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,A_full28_noObfNew,0.03,9,4.0,0.4444444444444444
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,A_full28_noObfNew,0.05,9,6.0,0.6666666666666666
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,B_no_interval27,0.01,9,4.5,0.5
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,B_no_interval27,0.03,9,8.0,0.8888888888888888
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,all_normal,B_no_interval27,0.05,9,8.0,0.8888888888888888
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,A_full28_noObfNew,0.01,9,2.5,0.2777777777777778
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,A_full28_noObfNew,0.03,9,4.0,0.4444444444444444
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,A_full28_noObfNew,0.05,9,6.0,0.6666666666666666
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,B_no_interval27,0.01,9,4.5,0.5
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,B_no_interval27,0.03,9,8.0,0.8888888888888888
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,benign,B_no_interval27,0.05,9,8.0,0.8888888888888888
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,hard_benign,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,A_full28_noObfNew,0.01,6,0.0,0.0
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,A_full28_noObfNew,0.03,6,0.5,0.08333333333333333
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,A_full28_noObfNew,0.05,6,1.5,0.25
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,B_no_interval27,0.01,6,2.0,0.3333333333333333
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,B_no_interval27,0.03,6,5.0,0.8333333333333334
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,malicious,B_no_interval27,0.05,6,5.0,0.8333333333333334
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C3_ndc1_nojs_noinstall_noscriptentry,True,mastra_malicious,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,False,all_normal,A_full28_noObfNew,0.01,1821,10.5,0.005766062602965404
+validation_G2g_CV,C4_ndc_ge1_nojs,False,all_normal,A_full28_noObfNew,0.03,1821,57.0,0.03130148270181219
+validation_G2g_CV,C4_ndc_ge1_nojs,False,all_normal,A_full28_noObfNew,0.05,1821,89.5,0.04914881933003844
+validation_G2g_CV,C4_ndc_ge1_nojs,False,all_normal,B_no_interval27,0.01,1821,7.5,0.004118616144975288
+validation_G2g_CV,C4_ndc_ge1_nojs,False,all_normal,B_no_interval27,0.03,1821,36.0,0.019769357495881382
+validation_G2g_CV,C4_ndc_ge1_nojs,False,all_normal,B_no_interval27,0.05,1821,42.0,0.023064250411861616
+validation_G2g_CV,C4_ndc_ge1_nojs,False,benign,A_full28_noObfNew,0.01,1587,5.5,0.003465658475110271
+validation_G2g_CV,C4_ndc_ge1_nojs,False,benign,A_full28_noObfNew,0.03,1587,33.5,0.02110901071203529
+validation_G2g_CV,C4_ndc_ge1_nojs,False,benign,A_full28_noObfNew,0.05,1587,57.0,0.03591682419659735
+validation_G2g_CV,C4_ndc_ge1_nojs,False,benign,B_no_interval27,0.01,1587,3.0,0.001890359168241966
+validation_G2g_CV,C4_ndc_ge1_nojs,False,benign,B_no_interval27,0.03,1587,20.5,0.0129174543163201
+validation_G2g_CV,C4_ndc_ge1_nojs,False,benign,B_no_interval27,0.05,1587,25.5,0.01606805293005671
+validation_G2g_CV,C4_ndc_ge1_nojs,False,hard_benign,A_full28_noObfNew,0.01,234,5.0,0.021367521367521368
+validation_G2g_CV,C4_ndc_ge1_nojs,False,hard_benign,A_full28_noObfNew,0.03,234,23.5,0.10042735042735043
+validation_G2g_CV,C4_ndc_ge1_nojs,False,hard_benign,A_full28_noObfNew,0.05,234,32.5,0.1388888888888889
+validation_G2g_CV,C4_ndc_ge1_nojs,False,hard_benign,B_no_interval27,0.01,234,4.5,0.019230769230769232
+validation_G2g_CV,C4_ndc_ge1_nojs,False,hard_benign,B_no_interval27,0.03,234,15.5,0.06623931623931624
+validation_G2g_CV,C4_ndc_ge1_nojs,False,hard_benign,B_no_interval27,0.05,234,16.5,0.07051282051282051
+validation_G2g_CV,C4_ndc_ge1_nojs,False,malicious,A_full28_noObfNew,0.01,3493,3266.5,0.9351560263383911
+validation_G2g_CV,C4_ndc_ge1_nojs,False,malicious,A_full28_noObfNew,0.03,3493,3347.0,0.9582021185227598
+validation_G2g_CV,C4_ndc_ge1_nojs,False,malicious,A_full28_noObfNew,0.05,3493,3376.0,0.9665044374463212
+validation_G2g_CV,C4_ndc_ge1_nojs,False,malicious,B_no_interval27,0.01,3493,3255.0,0.9318637274549098
+validation_G2g_CV,C4_ndc_ge1_nojs,False,malicious,B_no_interval27,0.03,3493,3349.5,0.9589178356713427
+validation_G2g_CV,C4_ndc_ge1_nojs,False,malicious,B_no_interval27,0.05,3493,3354.5,0.9603492699685084
+validation_G2g_CV,C4_ndc_ge1_nojs,False,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,False,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,False,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,False,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,False,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,False,mastra_malicious,B_no_interval27,0.05,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,True,all_normal,A_full28_noObfNew,0.01,18,6.5,0.3611111111111111
+validation_G2g_CV,C4_ndc_ge1_nojs,True,all_normal,A_full28_noObfNew,0.03,18,10.0,0.5555555555555556
+validation_G2g_CV,C4_ndc_ge1_nojs,True,all_normal,A_full28_noObfNew,0.05,18,12.5,0.6944444444444444
+validation_G2g_CV,C4_ndc_ge1_nojs,True,all_normal,B_no_interval27,0.01,18,4.5,0.25
+validation_G2g_CV,C4_ndc_ge1_nojs,True,all_normal,B_no_interval27,0.03,18,14.5,0.8055555555555556
+validation_G2g_CV,C4_ndc_ge1_nojs,True,all_normal,B_no_interval27,0.05,18,14.5,0.8055555555555556
+validation_G2g_CV,C4_ndc_ge1_nojs,True,benign,A_full28_noObfNew,0.01,13,3.0,0.23076923076923078
+validation_G2g_CV,C4_ndc_ge1_nojs,True,benign,A_full28_noObfNew,0.03,13,5.0,0.38461538461538464
+validation_G2g_CV,C4_ndc_ge1_nojs,True,benign,A_full28_noObfNew,0.05,13,7.5,0.5769230769230769
+validation_G2g_CV,C4_ndc_ge1_nojs,True,benign,B_no_interval27,0.01,13,4.5,0.34615384615384615
+validation_G2g_CV,C4_ndc_ge1_nojs,True,benign,B_no_interval27,0.03,13,9.5,0.7307692307692308
+validation_G2g_CV,C4_ndc_ge1_nojs,True,benign,B_no_interval27,0.05,13,9.5,0.7307692307692308
+validation_G2g_CV,C4_ndc_ge1_nojs,True,hard_benign,A_full28_noObfNew,0.01,5,3.5,0.7
+validation_G2g_CV,C4_ndc_ge1_nojs,True,hard_benign,A_full28_noObfNew,0.03,5,5.0,1.0
+validation_G2g_CV,C4_ndc_ge1_nojs,True,hard_benign,A_full28_noObfNew,0.05,5,5.0,1.0
+validation_G2g_CV,C4_ndc_ge1_nojs,True,hard_benign,B_no_interval27,0.01,5,0.0,0.0
+validation_G2g_CV,C4_ndc_ge1_nojs,True,hard_benign,B_no_interval27,0.03,5,5.0,1.0
+validation_G2g_CV,C4_ndc_ge1_nojs,True,hard_benign,B_no_interval27,0.05,5,5.0,1.0
+validation_G2g_CV,C4_ndc_ge1_nojs,True,malicious,A_full28_noObfNew,0.01,6,0.0,0.0
+validation_G2g_CV,C4_ndc_ge1_nojs,True,malicious,A_full28_noObfNew,0.03,6,0.5,0.08333333333333333
+validation_G2g_CV,C4_ndc_ge1_nojs,True,malicious,A_full28_noObfNew,0.05,6,1.5,0.25
+validation_G2g_CV,C4_ndc_ge1_nojs,True,malicious,B_no_interval27,0.01,6,2.0,0.3333333333333333
+validation_G2g_CV,C4_ndc_ge1_nojs,True,malicious,B_no_interval27,0.03,6,5.0,0.8333333333333334
+validation_G2g_CV,C4_ndc_ge1_nojs,True,malicious,B_no_interval27,0.05,6,5.0,0.8333333333333334
+validation_G2g_CV,C4_ndc_ge1_nojs,True,mastra_malicious,A_full28_noObfNew,0.01,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,True,mastra_malicious,A_full28_noObfNew,0.03,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,True,mastra_malicious,A_full28_noObfNew,0.05,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,True,mastra_malicious,B_no_interval27,0.01,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,True,mastra_malicious,B_no_interval27,0.03,0,0.0,
+validation_G2g_CV,C4_ndc_ge1_nojs,True,mastra_malicious,B_no_interval27,0.05,0,0.0,
