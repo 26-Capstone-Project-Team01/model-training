@@ -1,0 +1,249 @@
+{
+ "stage": "A",
+ "test_read": false,
+ "grouping": "G2g",
+ "g2g_mapping_sha256": "d9b24229953487fcaf3884c1135570f8b82bf5eb854cde51b0f4188eb05a86d5",
+ "g2g_fold_assignment_sha256": "22b7df50129b8b0c83a246c676442cefb04998c7aab45a45e2939d1529205e33",
+ "feature_sets": {
+  "A_full28_noObfNew": [
+   "installScriptPresent",
+   "installScriptAdded",
+   "scriptEntryAdded",
+   "newDependencyAdded",
+   "newDependencyCount",
+   "updateType",
+   "updateInterval",
+   "obfChangedFileCount",
+   "obfHexIdentRatioChange",
+   "obfHexIdentRatioChangedCode",
+   "obfHexNumberRatioChange",
+   "obfHexNumberRatioChangedCode",
+   "obfBracketAccessRatioChange",
+   "obfBracketAccessRatioChangedCode",
+   "obfEscapeDensityChange",
+   "obfEscapeDensityChangedCode",
+   "obfShortIdentRatioChange",
+   "obfShortIdentRatioChangedCode",
+   "obfMeanIdentLengthChange",
+   "obfMeanIdentLengthChangedCode",
+   "obfWhitespaceRatioChange",
+   "obfWhitespaceRatioChangedCode",
+   "installHookNewProgramCount",
+   "installHookArgsChanged",
+   "installHookRefFileChanged",
+   "installHookNewExternalExecCount",
+   "addedProcExecCallCount",
+   "addedNetworkCallCount"
+  ],
+  "B_no_interval27": [
+   "installScriptPresent",
+   "installScriptAdded",
+   "scriptEntryAdded",
+   "newDependencyAdded",
+   "newDependencyCount",
+   "updateType",
+   "obfChangedFileCount",
+   "obfHexIdentRatioChange",
+   "obfHexIdentRatioChangedCode",
+   "obfHexNumberRatioChange",
+   "obfHexNumberRatioChangedCode",
+   "obfBracketAccessRatioChange",
+   "obfBracketAccessRatioChangedCode",
+   "obfEscapeDensityChange",
+   "obfEscapeDensityChangedCode",
+   "obfShortIdentRatioChange",
+   "obfShortIdentRatioChangedCode",
+   "obfMeanIdentLengthChange",
+   "obfMeanIdentLengthChangedCode",
+   "obfWhitespaceRatioChange",
+   "obfWhitespaceRatioChangedCode",
+   "installHookNewProgramCount",
+   "installHookArgsChanged",
+   "installHookRefFileChanged",
+   "installHookNewExternalExecCount",
+   "addedProcExecCallCount",
+   "addedNetworkCallCount"
+  ]
+ },
+ "condition": "D06 (fit rows of D06 era)",
+ "guards": {
+  "G1_prepare_G2f_equals_final_train_prepare": true,
+  "G3_cv_G2f_model_A_equals_stageA": true,
+  "G2_folds_equal_g2g_recovery": true,
+  "G4_final_model_A_equals_stageA": true,
+  "G5_threshold_roundtrip_reproduces_calibration_fp": true,
+  "G5_thresholds_csv_equals_json": true
+ },
+ "thresholds_final": [
+  {
+   "stage": "final",
+   "cal_seed": 20261109,
+   "fold": -1,
+   "model": "A_full28_noObfNew",
+   "target_fpr": 0.01,
+   "threshold": 0.274229778650439,
+   "cal_fp": 4,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261109,
+   "fold": -1,
+   "model": "A_full28_noObfNew",
+   "target_fpr": 0.03,
+   "threshold": 0.0020828688631228274,
+   "cal_fp": 13,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261109,
+   "fold": -1,
+   "model": "A_full28_noObfNew",
+   "target_fpr": 0.05,
+   "threshold": 0.00027960420903862905,
+   "cal_fp": 23,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261109,
+   "fold": -1,
+   "model": "B_no_interval27",
+   "target_fpr": 0.01,
+   "threshold": 0.08294384325024931,
+   "cal_fp": 1,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261109,
+   "fold": -1,
+   "model": "B_no_interval27",
+   "target_fpr": 0.03,
+   "threshold": 0.04010378031560165,
+   "cal_fp": 8,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261109,
+   "fold": -1,
+   "model": "B_no_interval27",
+   "target_fpr": 0.05,
+   "threshold": 0.04010378031560165,
+   "cal_fp": 8,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261110,
+   "fold": -1,
+   "model": "A_full28_noObfNew",
+   "target_fpr": 0.01,
+   "threshold": 0.26484099774171,
+   "cal_fp": 4,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261110,
+   "fold": -1,
+   "model": "A_full28_noObfNew",
+   "target_fpr": 0.03,
+   "threshold": 0.0013458053854958616,
+   "cal_fp": 13,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261110,
+   "fold": -1,
+   "model": "A_full28_noObfNew",
+   "target_fpr": 0.05,
+   "threshold": 0.0001777728256017584,
+   "cal_fp": 23,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261110,
+   "fold": -1,
+   "model": "B_no_interval27",
+   "target_fpr": 0.01,
+   "threshold": 0.5688619133097543,
+   "cal_fp": 4,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261110,
+   "fold": -1,
+   "model": "B_no_interval27",
+   "target_fpr": 0.03,
+   "threshold": 0.09912501513443418,
+   "cal_fp": 7,
+   "cal_normal": 460
+  },
+  {
+   "stage": "final",
+   "cal_seed": 20261110,
+   "fold": -1,
+   "model": "B_no_interval27",
+   "target_fpr": 0.05,
+   "threshold": 0.04174969696578617,
+   "cal_fp": 17,
+   "cal_normal": 460
+  }
+ ],
+ "model_sha256": {
+  "A_full28_noObfNew__seed20261109.txt": "249983ebfd4a6d38cf61d3c449748707a85fdfa45d5f7fe1d92c2958992178a5",
+  "A_full28_noObfNew__seed20261110.txt": "95ede481c9b76e3ad28d7363097c8e83722dd183e091e8072fd2f282baf2b0b9",
+  "B_no_interval27__seed20261109.txt": "63602caaef2d6fcedd5123643b7ec986798a8187706add713d3c5646695eda57",
+  "B_no_interval27__seed20261110.txt": "37c1c61a529f2a28703d23effb65fa4f97b4bf0a7896b65cf33343f1fc869bfe"
+ },
+ "cell_assignment_sha256": "c937715545e02ef2943949be71408fef03ba341494221b0f55d9365d61105dfa",
+ "thresholds_json_sha256": "8f165a8300144a792462193543c45813747c5a4d2d4a9684a3d0cc9919592359",
+ "final_calibration_assignment_sha256": "531ffe46895bf5d0fb204d03026392107c3ad2bed896775300c6aa717f32aa73",
+ "inputs_sha256": {
+  "features": "bb6481fa264c75c0cf6f32ae04d3983b01c4a49e884e4f9ee6ecfcea861efedb",
+  "run_m1m4": "6e70c17cdbdefe8b65f64b40d092636cb828b71fc65e593fdc1e0daf3d16abf8",
+  "snapshot": "049bf00c0269ff9638caad8273f3dc49254ba91cec9da35ebd3c4db87cf62854",
+  "final_train": "f1483647bac49374928da9df448626507144d35440961b1b69f017715f8107ad",
+  "run_compare": "312f7b8dd75126e894ee67df69159f493442eded0034da53b32f99d5ee465914",
+  "script": "19caa6fc2a6ac8fe25f5582adefd11e4fe7c26104c93a91b001e2c26ed7f17cb",
+  "data_inputs": {
+   "train.csv": "9237bf7450761ae3e9bcfc716be8efb331875846aec368c0b44da2bb5ed9ae96",
+   "split_assignment.csv": "3599396cde88d7c5cb7da3fbf49074599115b035844edee01f4cbdf2667150d7",
+   "malicious_pair_groups.csv": "f181fa37068ee65d30033acb27fec7d2671dad4900a9a2292e5c6024a4f5fe6f",
+   "baselines.csv": "8b2507178f8914c797678e47e5f1e14f70af8a66efdc5bdae127ab6d2b738213",
+   "d06_train.csv": "22fbc8752fff5fff90e40b911f6bf7d187769b4566db957d65a37a16be7d2c23"
+  }
+ },
+ "lightgbm_params": {
+  "objective": "binary",
+  "metric": "binary_logloss",
+  "verbosity": -1,
+  "num_threads": 2,
+  "deterministic": true,
+  "force_col_wise": true,
+  "seed": 20261109
+ },
+ "rounds": 200,
+ "cal_seeds": [
+  20261109,
+  20261110
+ ],
+ "targets": [
+  0.01,
+  0.03,
+  0.05
+ ],
+ "environment": {
+  "python": "3.13.18",
+  "lightgbm": "4.7.0",
+  "sklearn": "1.9.1",
+  "pandas": "3.0.6",
+  "numpy": "2.5.3"
+ }
+}

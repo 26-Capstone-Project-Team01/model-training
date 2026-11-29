@@ -1,0 +1,24 @@
+{
+ "check": "final_train.py (exp/d08-g2f-final-test) re-run in the pinned environment vs stored phase1",
+ "identical": {
+  "frozen_thresholds.json": true,
+  "thresholds.csv": true,
+  "calibration_scores.csv": true,
+  "final_calibration_assignment.csv": true,
+  "training_log.csv": true,
+  "models/M1_seed20261109.txt": true,
+  "models/M1_seed20261110.txt": true,
+  "models/M2-r_seed20261109.txt": true,
+  "models/M2-r_seed20261110.txt": true,
+  "models/M2_seed20261109.txt": true,
+  "models/M2_seed20261110.txt": true,
+  "models/M3_seed20261109.txt": true,
+  "models/M3_seed20261110.txt": true,
+  "models/M4-r_seed20261109.txt": true,
+  "models/M4-r_seed20261110.txt": true,
+  "models/M4_seed20261109.txt": true,
+  "models/M4_seed20261110.txt": true
+ },
+ "frozen_thresholds_sha256": "98abc772b440aa9ed9b3c9035aa28363e53d333714d4dc45e29c0adfd0805aa1",
+ "all_identical": true
+}
