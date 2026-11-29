@@ -1,0 +1,19 @@
+{
+ "seeds": [
+  20261109,
+  20261110,
+  20261111,
+  20261112,
+  20261113,
+  20261114,
+  20261115,
+  20261116,
+  20261117,
+  20261118
+ ],
+ "test_note": "Test 684 was used repeatedly in earlier D08 work; all Test numbers are development evaluations.",
+ "c1_population": {
+  "validation": 11,
+  "test": 3
+ }
+}

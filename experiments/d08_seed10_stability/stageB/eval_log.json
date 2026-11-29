@@ -1,0 +1,9 @@
+{
+ "stage_A_lock_sha256": "15f660e9e39cfe17db614cc2302131b3229d1ad6998a6b66661fbe44ce5ef280",
+ "test_sha256": "21a7c19ea5b5128f69ee4d253db138726bac3c74eeb92d52f87dde94219e45ea",
+ "test_is_development_evaluation": true,
+ "thresholds_reestimated": false,
+ "disjoint_check": "PR #13 check_disjoint passed",
+ "script_sha256": "6274f70d6c3b65159d115a9c364d21cc8a6baa5c6223f1009a0d9b164ef8b80b",
+ "elapsed_s": 5.6
+}
