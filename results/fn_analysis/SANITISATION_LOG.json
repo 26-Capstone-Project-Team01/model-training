@@ -1,0 +1,20 @@
+{
+ "file": "results/fn_analysis/d06_fn_samples.csv",
+ "column": "addedInstallHooks",
+ "rule": "hook entry '<key>=<command>' -> '<key>=<redacted sha1:sha1(entry)[:16]>'",
+ "rows": 1813,
+ "rows_changed": 1209,
+ "distinct_values": 26,
+ "distinct_entries": 26,
+ "checks": {
+  "rows_equal": true,
+  "header_equal": true,
+  "other_columns_identical": true,
+  "unchanged_rows_byte_identical": true,
+  "distinct_values_preserved": true,
+  "same_value_same_tag": true,
+  "only_tags_remain": true,
+  "no_suspicious_text_in_column": true
+ },
+ "note": "Current file only. Original text remains in earlier Git commits until history is rewritten (separate decision)."
+}

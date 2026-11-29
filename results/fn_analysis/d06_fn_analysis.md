@@ -168,8 +168,8 @@ pair별 목록(운영점별, 모델별 확률·판정, feature, 공격 흔적)�
 - **변경 JS가 있는지 자체도 다르다.** 변경 JS가 없어 ChangedCode feature가 결측인 비율은 같은 유형 정상 A 18.5%, B 14.4%, C 40.6%, 공통 미탐 A 2.4%, B 4.5%, C 9.4%이다.
 - **난독화 feature를 모두 넣은 모델의 일반화는 근거 없음(미검증).** 29개 feature를 모두 쓴 D06-E00은 Train campaign CV 결과가 없다(`results/cv`·`results/e10`에는 E06·E09·E10만 있다). 이 분석에서는 E00의 일반화 여부를 판단하지 않는다.
 - **공격 흔적(데이터 저장소 `derived/pairs/malicious_pair_groups.csv`, 고정 커밋)**:
-  - `mini-shai-hulud_2026-05`(악성 198쌍, fold 1): E09가 놓친 pair의 추가 install hook은 `preinstall=bun run index.js` 46, `preinstall=node setup.mjs` 11, 잡은 pair는 `preinstall=node setup.mjs` 78, `preinstall=node index.js` 16, `preinstall=node opensearch.mjs` 1이다. 모델은 hook이 추가됐는지(bool)만 보고 명령 내용은 보지 않는다.
-  - 공통 미탐 A 124쌍의 추가 install hook 상위: `preinstall=bun run index.js` 46, `postinstall=node bundle.js` 33.
+  - `mini-shai-hulud_2026-05`(악성 198쌍, fold 1): E09가 놓친 pair의 추가 install hook은 `preinstall=<redacted sha1:54f51127fe6d924d>` 46, `preinstall=<redacted sha1:16f9626ac7913cfc>` 11, 잡은 pair는 `preinstall=<redacted sha1:16f9626ac7913cfc>` 78, `preinstall=<redacted sha1:8cdc2eed73c92145>` 16, `preinstall=<redacted sha1:0c49b7227d350cab>` 1이다. 모델은 hook이 추가됐는지(bool)만 보고 명령 내용은 보지 않는다.
+  - 공통 미탐 A 124쌍의 추가 install hook 상위: `preinstall=<redacted sha1:54f51127fe6d924d>` 46, `postinstall=<redacted sha1:61a696f0911867fa>` 33.
   - E09가 놓친 B 유형 49쌍의 추가 의존성: `@tanstack/setup` 40, `@opensearch/setup` 2, `@antv/setup` 1. 모델은 의존성 추가 여부·개수만 보고 이름·출처·새로 생긴 패키지인지는 보지 않는다.
   - `injective_2026-07` 12쌍 중 11쌍은 변경된 JS 파일이 없다(그중 E09 미탐 11쌍).
   - 공통 미탐 C 128쌍 중 변경 JS 파일이 1개인 비율은 70.3%이고, 상위 캠페인에서 `largestChangedJsSha1`(가장 큰 변경 JS 파일 전체의 해시) 고유값 수는 `individuals_case` 34/35, `autotel-node-env-resolver_2026-06` 27/27, `miasma_2026-06` 26/26로, 이 열의 파일 전체 해시는 대부분 pair마다 다르다. 주입된 payload 자체나 다른 변경 파일의 해시가 재사용되는지는 이 열만으로 알 수 없어 미검증이다.
@@ -191,7 +191,7 @@ pair별 목록(운영점별, 모델별 확률·판정, feature, 공격 흔적)�
 | 우선순위 | 개선 방법 | 해결하려는 미탐 문제 | 기대 효과 | 근거 |
 | --- | --- | --- | --- | --- |
 | 1 | **기존 난독화 feature 일부를 package.json 모델에 다시 넣고 campaign CV로 평가**: 변경 JS 유무(obfChangedFileCount>0)와 분리도가 캠페인 균등으로도 남은 ChangedCode 비율 몇 개(공백·대괄호 접근·짧은 식별자·16진수). feature 추출 변경 없이 바로 가능 | A·B·C 전반, 특히 package.json 값이 정상과 같은 공통 미탐 | 모델 입력에 미탐을 구별할 정보를 처음으로 넣음 | 4-1의 AUC (AUC를 잰 수치형 2개(updateInterval, newDependencyCount) 0.39~0.66 vs 난독화 feature 상위), 변경 JS 결측 비율 차이. 29개 전부 넣은 E00은 campaign CV 근거 없음(미검증) |
-| 2 | **변경·추가된 JS 코드의 행위(API) feature 추가**: 새로 생긴 `child_process`·`eval`/`Function`·네트워크(`http(s)`, `fetch`, `dns`)·환경변수/자격증명 파일 접근·base64 디코드, 그리고 install hook이 이번에 추가·변경된 파일을 실행하는지 | C 유형 미탐(공통 128: hook·의존성 없이 JS에 코드 주입)과 A 유형 미탐(공통 124) | 난독화 여부와 상관없이 악성 '행위'에 직접 신호 | 공통 미탐 C의 변경 JS 1개 비율 70.3%, 가장 큰 변경 JS 파일 전체 해시가 대부분 pair마다 다름(payload 자체 해시 재사용은 미검증), 공통 미탐 A의 hook 상위 `preinstall=bun run index.js`, `postinstall=node bundle.js` |
+| 2 | **변경·추가된 JS 코드의 행위(API) feature 추가**: 새로 생긴 `child_process`·`eval`/`Function`·네트워크(`http(s)`, `fetch`, `dns`)·환경변수/자격증명 파일 접근·base64 디코드, 그리고 install hook이 이번에 추가·변경된 파일을 실행하는지 | C 유형 미탐(공통 128: hook·의존성 없이 JS에 코드 주입)과 A 유형 미탐(공통 124) | 난독화 여부와 상관없이 악성 '행위'에 직접 신호 | 공통 미탐 C의 변경 JS 1개 비율 70.3%, 가장 큰 변경 JS 파일 전체 해시가 대부분 pair마다 다름(payload 자체 해시 재사용은 미검증), 공통 미탐 A의 hook 상위 `preinstall=<redacted sha1:54f51127fe6d924d>`, `postinstall=<redacted sha1:61a696f0911867fa>` |
 | 3 | **추가된 의존성 정체 feature 추가**: 새 의존성 패키지가 업데이트 직전에 처음 publish됐는지, 그 의존성의 install script 여부, 버전 지정이 URL/git/tarball인지 | B 유형 미탐(E09 기준 49)과 의존성을 동반한 A 미탐 | 의존성 추가 '여부'가 같은 정상 B와 구별 | E09가 놓친 B의 추가 의존성 상위: `@tanstack/setup` 40 |
 | 4 | **LightGBM 학습 방식 보완**: early stopping을 학습 fold 내부 검증으로 분리, `scale_pos_weight`/class weight로 Recall 우선, Recall 목표 임계값을 학습 fold에서 정함 | 전반 | CV 수치의 낙관 편향 제거, Recall 우선 운영점 | 4-1 모델 설정, best_iteration 3~78 |
 | 5 | **updateInterval 의존 점검(E04를 같은 CV로)**: updateInterval 제거·구간화 | 지름길 학습으로 짧은 간격 공격을 놓치는 문제 | 1~3의 feature가 실제로 쓰이는지 보는 기준선 | H1. D06-E04는 campaign CV 결과가 없다 |
