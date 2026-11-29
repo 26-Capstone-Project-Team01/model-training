@@ -59,15 +59,24 @@ Test 28개 94.20/97.32, 3.04/3.48, 5.00/10.00; 27개 93.30/93.75, 2.61/1.09, 5.0
   Test에는 이 행이 없으므로 Test Macro는 영향이 없다.
 
 ## 5. 임계값 정밀도 문제와 처리
+> **정정(2026-11-29):** 처음 기록한 원인("pandas `to_csv` 기본 형식이 유효숫자 16자리로 저장해 1 ulp가 사라진다")은 틀렸다.
+> `to_csv`는 값을 정확히(최단 왕복 표현) 쓴다. 정밀도는 **`pd.read_csv` 기본 C 파서로 다시 읽을 때** 사라진다(정확히 반올림하지 않아 수 ulp 어긋남).
+> 검증: `experiments/d08_threshold_precision_audit`.
 - PR #13 `calibrate`는 임계값을 경계 점수보다 1 ulp 큰 값(`nextafter(boundary, +inf)`)으로 정해 경계 동점을 음성으로 둔다.
-  pandas `to_csv` 기본 형식(유효숫자 16자리)으로 임계값을 저장하면 이 1 ulp가 사라져 임계값이 경계 점수와 같아지고, 경계 동점이 양성이 된다.
+  CSV에 쓴 임계값과 점수를 `pd.read_csv` 기본 파서로 읽으면 이 1 ulp 차이가 사라지거나 어긋나 임계값이 경계 점수 이하로 읽히고, 경계 동점이 양성이 된다.
 - 27개 모델은 `updateInterval`이 빠지며 정상 쌍 다수가 같은 점수를 가진다(seed 20261109 최종 calibration 460쌍 중 82쌍이 같은 점수). 그래서 영향이 컸다.
-  CSV 16자리 임계값을 쓰면 27개 3% seed 20261109의 최종 calibration FP가 8 → 90, Test FPR이 2.61% → 22.6%가 된다(`legacy/DIAGNOSTIC_ONLY_invalid_csv16_thresholds_metrics.csv`, **오류 진단 전용이며 유효한 결과가 아니다**).
-- 처리: 점수·임계값을 `%.17g`와 JSON으로 정확히 저장하고 다시 읽어 calibration FP를 재현하는 G5 가드를 추가했다. 이 문제는 calibration 데이터만으로 확인되며(저장 임계값으로 calibration FP를 다시 세면 기록과 다름) Test 결과로 정한 것이 아니다. 모델·임계값 값 자체는 바뀌지 않았다.
+  기본 파서로 다시 읽은 임계값·점수를 쓰면 27개 3% seed 20261109의 최종 calibration FP가 8 → 90, Test FPR이 2.61% → 22.6%가 된다
+  (`legacy/DIAGNOSTIC_ONLY_invalid_default_parser_thresholds_metrics.csv`, **오류 진단 전용이며 유효한 결과가 아니다**).
+- 처리: 점수·임계값을 다시 읽을 때 `float_precision="round_trip"`을 쓰고, 정확한 임계값을 `thresholds.json`에도 저장했다.
+  저장 시 `%.17g`도 적용했으나 원인 해결에 필요한 것은 정확한 재로딩이다(`to_csv` 기본 형식도 정확하다).
+- **G5 가드는 그대로 유효하다.** G5는 `thresholds.json`과 `round_trip`으로 다시 읽은 임계값·calibration 점수로 모든 셀의 calibration FP를 재현하는지 확인한다.
+  즉 "저장 후 정확한 재로딩"을 검사하며, 원인 설명 정정과 무관하게 같은 결과(통과)다. 이 문제는 calibration 데이터만으로 확인되며 Test 결과로 정한 것이 아니다. 모델·임계값 값 자체는 바뀌지 않았다.
   정확한 임계값을 쓴 결과가 이전 기록의 27개 Test 값과 맞는다.
-- **기존 실험에도 같은 저장 방식이 있다.** `exp/d08-full-model-compare`의 `run_compare.py` → `eval_compare.py`가 `thresholds.csv`를 거친다.
-  그 stage A 최종 임계값 204개 중 143개가 1 ulp 이상 줄었고, 147개 셀에서 calibration FP가 늘었다(대부분 +1, base7_x1·C5·gs24 일부 +2~5).
-  기존 파일은 수정하지 않았다. **별도 검증 대상:** 기존 stage B 수치(특히 동점이 많은 모델)의 재확인.
+- `code/run_f28_f27.py` 15~17행 docstring에는 정정 전 설명("default CSV float format (16 significant digits)")이 남아 있다.
+  이 파일의 sha256은 `stageA/lock.json`의 `inputs_sha256.script`에 기록되어 있어 잠금 무결성을 위해 코드는 수정하지 않았다. 이 보고서의 설명이 우선한다.
+- **기존 실험에도 같은 재로딩 방식이 있다.** `exp/d08-full-model-compare`의 `eval_compare.py`가 `thresholds.csv`와 `scores_dev.csv.gz`, `test_scores`를 기본 파서로 읽는다.
+  최종 임계값 204개 중 143개가 다르게 읽히지만(137개는 작게, 6개는 크게), 34개 모델의 3% 순위와 full28_noObfNew|D06 수치는 바뀌지 않는다.
+  상세: `experiments/d08_threshold_precision_audit/REPORT.md`. 기존 파일은 수정하지 않았다.
 
 ## 6. Campaign별 성능
 Test 684, 목표 3%, seed 09 / 10 (`stageB/campaign_recall.csv`):
@@ -118,4 +127,4 @@ JS 변경 = `largestChangedJsSha1`이 비어 있지 않음(악성 행만 정의�
 
 ## 10. 산출물
 `stageA/`: 학습 기록, 모델 4개, CV·최종 점수(`%.17g`), 임계값(JSON/CSV), 셀 배정, 잠금(`lock.json`). `stageB/`: 지표, 캠페인, Test 점수, mastra/rspack 쌍별 결과.
-`legacy/`: **오류 진단 전용.** CSV 16자리로 잘린 임계값으로 계산한 지표이며 PR #13 임계값 규칙을 위반한 값이므로 성능 결과로 인용하지 않는다. `guards/`: 최종 12모델 재실행 확인.
+`legacy/`: **오류 진단 전용.** `pd.read_csv` 기본 파서로 다시 읽은(정밀도가 어긋난) 임계값·점수로 계산한 지표이며 PR #13 임계값 규칙을 위반한 값이므로 성능 결과로 인용하지 않는다. `guards/`: 최종 12모델 재실행 확인.

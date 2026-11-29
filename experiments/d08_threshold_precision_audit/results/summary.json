@@ -1,0 +1,75 @@
+{
+ "n_models": 34,
+ "parsing": {
+  "scores_dev_values_changed_by_default_parser": 213999,
+  "scores_dev_values_total": 519384,
+  "test_scores_values_changed_by_default_parser": 1459,
+  "test_scores_values_total": 46512,
+  "thresholds_changed_by_default_parser": 849,
+  "thresholds_total": 1224
+ },
+ "final_thresholds": {
+  "total": 204,
+  "exact_read_equals_lock": 204,
+  "default_parser_differs_from_lock": 143,
+  "default_below_exact": 137,
+  "default_above_exact": 6,
+  "ulp_range": [
+   -3059,
+   1
+  ],
+  "lost_by_target": {
+   "0.01": 34,
+   "0.03": 50,
+   "0.05": 59
+  },
+  "lost_by_seed": {
+   "20261109": 65,
+   "20261110": 78
+  },
+  "cells_extra_cal_fp_stageB": 147,
+  "cells_fewer_cal_fp_stageB": 0,
+  "max_extra_cal_fp_stageB": 5
+ },
+ "cv_thresholds": {
+  "total": 1020,
+  "default_parser_differs": 706,
+  "cells_extra_cal_fp_stageB": 676,
+  "cells_fewer_cal_fp_stageB": 0,
+  "max_extra_cal_fp_stageB": 3
+ },
+ "exact_reads_reproduce_recorded_cal_fp": {
+  "cv": 1020,
+  "final": 204
+ },
+ "original_reproduces_stageB": {
+  "rows": 408,
+  "TP": true,
+  "FP": true,
+  "hard_FP": true,
+  "recall": true,
+  "fpr_all_normal": true,
+  "fpr_hard_benign": true,
+  "macro_campaign_recall": true
+ },
+ "test_score_reinference": {
+  "final_calibration_bitwise_equal": 48,
+  "final_calibration_checks": 48,
+  "test_bitwise_equal_models": 0,
+  "test_checks": 58,
+  "max_abs_diff": 0.005434782608695704,
+  "max_rows_differ": 433,
+  "decision_changes_reinferred_vs_stored_any_target": 0
+ },
+ "reinference_crosscheck": {
+  "checks": 106,
+  "passed": 48,
+  "not_reinferable": [
+   "full35_lr|D06",
+   "full35_lr|D08",
+   "full35_mlp|D06",
+   "full35_mlp|D08",
+   "B3|D08"
+  ]
+ }
+}
