@@ -1,0 +1,6 @@
+{
+ "reproduces_metrics_by_seed": true,
+ "K": 14,
+ "decomposition_sums_to_macro_change": true,
+ "sweep_reproduces_rule_metrics": true
+}
