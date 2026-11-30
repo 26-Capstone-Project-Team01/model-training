@@ -9,6 +9,9 @@ Guards (all must hold before any A-D pair is scored):
      rows of every model bit-for-bit (scores_dev.csv, round_trip)
   G2 R0 thresholds == stored final thresholds in thresholds.json (bitwise) for 3% and 5%
   G3 the frozen pair file matches the sha256 recorded at freeze; package.json 7 + obfChangedFileCount present for every pair (obf ratios and X1 may be empty)
+Uncertainty: two separate things are reported. (1) per seed: Wilson 95% interval of that seed's FP / n (fp_by_group_seed.csv; the
+  summary gives the range of the 10 seed intervals' bounds); (2) seed-to-seed variation of FPR (mean, sd, min, max). No interval is computed for
+  the 10-seed mean FPR (seeds share the same pairs, so a Wilson interval at the mean FP count is not a valid 95% CI for it).
 Outputs: scores_ad.csv (pair x model x seed), thresholds_final_rules.json, fp_by_group_seed.csv, group_summary.csv, fp_pairs.csv, guards.json
 Usage: python -I -B eval_normal_ad.py --ws <d08_recovery> --exp <model-training/experiments> --pairs <frozen pairs.csv> --pairs-sha256 <hex> --out <dir>
 """
@@ -108,10 +111,8 @@ def main():
         .to_csv(out / "fp_pairs.csv", index=False, lineterminator="\n", float_format="%.17g")
     V = pd.read_csv(a.exp / "d08_final_selection/results/candidates.csv", float_precision="round_trip").set_index("candidate")
     Su = R.groupby(["operating_point", "group"]).agg(n=("n", "first"), fp_mean=("fp", "mean"), fp_min=("fp", "min"), fp_max=("fp", "max"), fpr_mean=("fpr", "mean"),
-                                                    fpr_min=("fpr", "min"), fpr_max=("fpr", "max"), fpr_sd=("fpr", "std"), wilson_lo_min=("wilson_lo", "min"),
-                                                    wilson_hi_max=("wilson_hi", "max")).reset_index()
-    ci = [wilson(r.fpr_mean * r.n, r.n) for r in Su.itertuples()]
-    Su["mean_fpr_wilson_lo"], Su["mean_fpr_wilson_hi"] = [c[0] for c in ci], [c[1] for c in ci]
+                                                    fpr_min=("fpr", "min"), fpr_max=("fpr", "max"), fpr_sd=("fpr", "std"), seed_wilson_lo_min=("wilson_lo", "min"), seed_wilson_lo_max=("wilson_lo", "max"),
+                                                    seed_wilson_hi_min=("wilson_hi", "min"), seed_wilson_hi_max=("wilson_hi", "max")).reset_index()
     Su["validation_fpr_mean"] = Su.operating_point.map(V.fpr_mean); Su["ratio_to_validation_fpr"] = Su.fpr_mean / Su.validation_fpr_mean
     Su.to_csv(out / "group_summary.csv", index=False, lineterminator="\n", float_format="%.17g")
     print(json.dumps(G)); print(Su[Su.group.isin(["A", "B", "C", "D", "all A-D"])].pivot(index="operating_point", columns="group", values="fpr_mean").round(4).to_string())
