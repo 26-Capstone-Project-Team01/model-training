@@ -1,0 +1,704 @@
+{
+ "stats": {
+  "pool": 23425,
+  "examined_pass1": 4327,
+  "examined_pass2": 480,
+  "packument_failed": 0,
+  "stage2_attempts": 2992,
+  "index_seconds": 25.6,
+  "stage1_candidates": {
+   "A": 12748,
+   "B": 4471,
+   "C": 913,
+   "D": 216232
+  },
+  "pass1_end": {
+   "A": 0,
+   "B": 200,
+   "C": 50,
+   "D": 0
+  },
+  "pass1_attempts": 2589,
+  "picked": {
+   "A": 200,
+   "B": 200,
+   "C": 50,
+   "D": 200
+  },
+  "targets": {
+   "A": 200,
+   "B": 200,
+   "C": 50,
+   "D": 200
+  },
+  "http_calls": 13334,
+  "http_bytes": 7337943575,
+  "http_seconds": 2337.8,
+  "wall_seconds": 5413.4,
+  "finished_at_utc": "2026-11-30T06:44:35Z",
+  "outcomes": {
+   "excluded": 19,
+   "group_changed": 2318,
+   "held": 4,
+   "kept": 650,
+   "stage2_error": 1
+  }
+ },
+ "kept_by_group": {
+  "A": 200,
+  "B": 200,
+  "C": 50,
+  "D": 200
+ },
+ "outcome_by_tried_group": {
+  "A": {
+   "excluded": 2,
+   "group_changed": 0,
+   "held": 0,
+   "kept": 200,
+   "stage2_error": 1
+  },
+  "B": {
+   "excluded": 11,
+   "group_changed": 1485,
+   "held": 2,
+   "kept": 200,
+   "stage2_error": 0
+  },
+  "C": {
+   "excluded": 6,
+   "group_changed": 833,
+   "held": 2,
+   "kept": 50,
+   "stage2_error": 0
+  },
+  "D": {
+   "excluded": 0,
+   "group_changed": 0,
+   "held": 0,
+   "kept": 200,
+   "stage2_error": 0
+  }
+ },
+ "outcome_by_pass": {
+  "1": {
+   "excluded": 17,
+   "group_changed": 2318,
+   "held": 4,
+   "kept": 250,
+   "stage2_error": 0
+  },
+  "2": {
+   "excluded": 2,
+   "group_changed": 0,
+   "held": 0,
+   "kept": 400,
+   "stage2_error": 1
+  }
+ },
+ "exclusion_hold_reason_counts": {
+  "added_dependency_malicious": 15,
+  "loader_marker": 4,
+  "npm_security_placeholder": 2,
+  "package_has_mal_history": 3
+ },
+ "excluded_or_held_packages": 23,
+ "marker_strong_counts": {
+  "code_after_100_blanks": 4
+ },
+ "hook_flag_counts": {},
+ "stage2_errors": {
+  "ExtractionError": 1
+ },
+ "feature_validation": {
+  "meta_feature_consistent_all_attempts": "2991/2991",
+  "kept_meta_feature_consistent": true,
+  "x1_status_kept": {
+   "ok": 650
+  },
+  "updateType_values": {
+   "patch": 431,
+   "minor": 157,
+   "major": 62
+  },
+  "model_A_feature_missing_cells": {
+   "obfHexIdentRatioChange": 58,
+   "obfHexIdentRatioChangedCode": 380,
+   "obfHexNumberRatioChange": 58,
+   "obfHexNumberRatioChangedCode": 380,
+   "obfBracketAccessRatioChange": 58,
+   "obfBracketAccessRatioChangedCode": 380,
+   "obfEscapeDensityChange": 58,
+   "obfEscapeDensityChangedCode": 380,
+   "obfShortIdentRatioChange": 58,
+   "obfShortIdentRatioChangedCode": 380,
+   "obfMeanIdentLengthChange": 58,
+   "obfMeanIdentLengthChangedCode": 380,
+   "obfWhitespaceRatioChange": 58,
+   "obfWhitespaceRatioChangedCode": 380
+  },
+  "missing_note": "obf *Change / *ChangedCode ratios are empty by construction when no JS file exists or changed (same as training data)",
+  "model_A_features": 28,
+  "pairs_with_any_missing_non_obf_ratio_feature": 0,
+  "by_group": {
+   "A": {
+    "n": 200,
+    "recomputed_group_matches": true,
+    "interval_days_median": 192.7,
+    "interval_days_min": 90.0,
+    "newDependencyCount_mean": 0.4,
+    "installScriptAdded_sum": 0,
+    "obfChangedFileCount_zero_share": 0.265,
+    "installScriptPresent_share": 0.005,
+    "x1_nonzero_pairs": 5,
+    "baseline_level": {
+     "L1": 144,
+     "L2": 56
+    },
+    "deprecated_new": 3,
+    "published_new_min": "2012-11-17T18:43:20.601Z",
+    "published_new_max": "2026-10-27T16:11:00.867Z",
+    "published_new_year": {
+     "2012": 1,
+     "2013": 2,
+     "2014": 2,
+     "2015": 5,
+     "2016": 11,
+     "2017": 12,
+     "2018": 18,
+     "2019": 10,
+     "2020": 12,
+     "2021": 18,
+     "2022": 16,
+     "2023": 19,
+     "2024": 20,
+     "2025": 23,
+     "2026": 31
+    },
+    "feature_range": {
+     "installScriptPresent": [
+      0.0,
+      1.0
+     ],
+     "installScriptAdded": [
+      0.0,
+      0.0
+     ],
+     "scriptEntryAdded": [
+      0.0,
+      1.0
+     ],
+     "newDependencyAdded": [
+      0.0,
+      1.0
+     ],
+     "newDependencyCount": [
+      0.0,
+      24.0
+     ],
+     "updateInterval": [
+      7776064.692,
+      134457104.933
+     ],
+     "obfChangedFileCount": [
+      0.0,
+      418.0
+     ],
+     "obfHexIdentRatioChange": [
+      0.0,
+      0.0
+     ],
+     "obfHexIdentRatioChangedCode": [
+      0.0,
+      0.0
+     ],
+     "obfHexNumberRatioChange": [
+      -0.0909090909090909,
+      0.1047005855935686
+     ],
+     "obfHexNumberRatioChangedCode": [
+      0.0,
+      0.7272727272727273
+     ],
+     "obfBracketAccessRatioChange": [
+      -0.25,
+      0.3731884057971014
+     ],
+     "obfBracketAccessRatioChangedCode": [
+      0.0,
+      0.6551724137931034
+     ],
+     "obfEscapeDensityChange": [
+      -0.7206438309084661,
+      0.0273875976759172
+     ],
+     "obfEscapeDensityChangedCode": [
+      0.0,
+      0.6471217251826769
+     ],
+     "obfShortIdentRatioChange": [
+      -0.7230686483282475,
+      0.6027568922305764
+     ],
+     "obfShortIdentRatioChangedCode": [
+      0.0,
+      1.0
+     ],
+     "obfMeanIdentLengthChange": [
+      -3.362672592153729,
+      6.18619187017952
+     ],
+     "obfMeanIdentLengthChangedCode": [
+      1.1666666666666667,
+      10.894736842105264
+     ],
+     "obfWhitespaceRatioChange": [
+      -0.411791993858264,
+      0.1718474301326199
+     ],
+     "obfWhitespaceRatioChangedCode": [
+      0.0001397038278848,
+      0.5674178706444334
+     ],
+     "installHookNewProgramCount": [
+      0.0,
+      0.0
+     ],
+     "installHookArgsChanged": [
+      0.0,
+      1.0
+     ],
+     "installHookRefFileChanged": [
+      0.0,
+      0.0
+     ],
+     "installHookNewExternalExecCount": [
+      0.0,
+      0.0
+     ],
+     "addedProcExecCallCount": [
+      0.0,
+      3.0
+     ],
+     "addedNetworkCallCount": [
+      0.0,
+      14.0
+     ]
+    },
+    "negative_values_in_nonchange_features": []
+   },
+   "B": {
+    "n": 200,
+    "recomputed_group_matches": true,
+    "interval_days_median": 4.8,
+    "interval_days_min": 0.0,
+    "newDependencyCount_mean": 1.0,
+    "installScriptAdded_sum": 0,
+    "obfChangedFileCount_zero_share": 1.0,
+    "installScriptPresent_share": 0.025,
+    "x1_nonzero_pairs": 0,
+    "baseline_level": {
+     "L1": 179,
+     "L2": 21
+    },
+    "deprecated_new": 2,
+    "published_new_min": "2012-10-25T20:38:43.923Z",
+    "published_new_max": "2026-10-29T09:25:12.335Z",
+    "published_new_year": {
+     "2012": 2,
+     "2013": 3,
+     "2014": 3,
+     "2015": 6,
+     "2016": 6,
+     "2017": 8,
+     "2018": 14,
+     "2019": 14,
+     "2020": 15,
+     "2021": 20,
+     "2022": 19,
+     "2023": 23,
+     "2024": 21,
+     "2025": 21,
+     "2026": 25
+    },
+    "feature_range": {
+     "installScriptPresent": [
+      0.0,
+      1.0
+     ],
+     "installScriptAdded": [
+      0.0,
+      0.0
+     ],
+     "scriptEntryAdded": [
+      0.0,
+      1.0
+     ],
+     "newDependencyAdded": [
+      1.0,
+      1.0
+     ],
+     "newDependencyCount": [
+      1.0,
+      1.0
+     ],
+     "updateInterval": [
+      163.741,
+      7516574.112
+     ],
+     "obfChangedFileCount": [
+      0.0,
+      0.0
+     ],
+     "obfHexIdentRatioChange": [
+      0.0,
+      0.0
+     ],
+     "obfHexIdentRatioChangedCode": null,
+     "obfHexNumberRatioChange": [
+      -0.0833333333333333,
+      0.0
+     ],
+     "obfHexNumberRatioChangedCode": null,
+     "obfBracketAccessRatioChange": [
+      -0.0434782608695652,
+      0.0
+     ],
+     "obfBracketAccessRatioChangedCode": null,
+     "obfEscapeDensityChange": [
+      0.0,
+      0.0
+     ],
+     "obfEscapeDensityChangedCode": null,
+     "obfShortIdentRatioChange": [
+      -0.3740079365079365,
+      0.0
+     ],
+     "obfShortIdentRatioChangedCode": null,
+     "obfMeanIdentLengthChange": [
+      0.0,
+      3.5033561296859164
+     ],
+     "obfMeanIdentLengthChangedCode": null,
+     "obfWhitespaceRatioChange": [
+      0.0,
+      0.0312391839214931
+     ],
+     "obfWhitespaceRatioChangedCode": null,
+     "installHookNewProgramCount": [
+      0.0,
+      0.0
+     ],
+     "installHookArgsChanged": [
+      0.0,
+      0.0
+     ],
+     "installHookRefFileChanged": [
+      0.0,
+      0.0
+     ],
+     "installHookNewExternalExecCount": [
+      0.0,
+      0.0
+     ],
+     "addedProcExecCallCount": [
+      0.0,
+      0.0
+     ],
+     "addedNetworkCallCount": [
+      0.0,
+      0.0
+     ]
+    },
+    "negative_values_in_nonchange_features": []
+   },
+   "C": {
+    "n": 50,
+    "recomputed_group_matches": true,
+    "interval_days_median": 204.1,
+    "interval_days_min": 90.24,
+    "newDependencyCount_mean": 1.0,
+    "installScriptAdded_sum": 0,
+    "obfChangedFileCount_zero_share": 1.0,
+    "installScriptPresent_share": 0.06,
+    "x1_nonzero_pairs": 0,
+    "baseline_level": {
+     "L1": 39,
+     "L2": 11
+    },
+    "deprecated_new": 1,
+    "published_new_min": "2013-12-06T09:12:19.387Z",
+    "published_new_max": "2026-10-09T12:35:39.100Z",
+    "published_new_year": {
+     "2013": 1,
+     "2014": 1,
+     "2015": 1,
+     "2016": 2,
+     "2017": 2,
+     "2018": 10,
+     "2019": 5,
+     "2020": 2,
+     "2021": 4,
+     "2022": 5,
+     "2023": 7,
+     "2024": 3,
+     "2025": 2,
+     "2026": 5
+    },
+    "feature_range": {
+     "installScriptPresent": [
+      0.0,
+      1.0
+     ],
+     "installScriptAdded": [
+      0.0,
+      0.0
+     ],
+     "scriptEntryAdded": [
+      0.0,
+      1.0
+     ],
+     "newDependencyAdded": [
+      1.0,
+      1.0
+     ],
+     "newDependencyCount": [
+      1.0,
+      1.0
+     ],
+     "updateInterval": [
+      7796745.44,
+      309121615.934
+     ],
+     "obfChangedFileCount": [
+      0.0,
+      0.0
+     ],
+     "obfHexIdentRatioChange": [
+      0.0,
+      0.0
+     ],
+     "obfHexIdentRatioChangedCode": null,
+     "obfHexNumberRatioChange": [
+      0.0,
+      0.0
+     ],
+     "obfHexNumberRatioChangedCode": null,
+     "obfBracketAccessRatioChange": [
+      0.0,
+      0.0
+     ],
+     "obfBracketAccessRatioChangedCode": null,
+     "obfEscapeDensityChange": [
+      0.0,
+      0.0
+     ],
+     "obfEscapeDensityChangedCode": null,
+     "obfShortIdentRatioChange": [
+      0.0,
+      0.0
+     ],
+     "obfShortIdentRatioChangedCode": null,
+     "obfMeanIdentLengthChange": [
+      0.0,
+      0.0
+     ],
+     "obfMeanIdentLengthChangedCode": null,
+     "obfWhitespaceRatioChange": [
+      0.0,
+      0.0
+     ],
+     "obfWhitespaceRatioChangedCode": null,
+     "installHookNewProgramCount": [
+      0.0,
+      0.0
+     ],
+     "installHookArgsChanged": [
+      0.0,
+      0.0
+     ],
+     "installHookRefFileChanged": [
+      0.0,
+      0.0
+     ],
+     "installHookNewExternalExecCount": [
+      0.0,
+      0.0
+     ],
+     "addedProcExecCallCount": [
+      0.0,
+      0.0
+     ],
+     "addedNetworkCallCount": [
+      0.0,
+      0.0
+     ]
+    },
+    "negative_values_in_nonchange_features": []
+   },
+   "D": {
+    "n": 200,
+    "recomputed_group_matches": true,
+    "interval_days_median": 4.0,
+    "interval_days_min": 0.0,
+    "newDependencyCount_mean": 0.02,
+    "installScriptAdded_sum": 0,
+    "obfChangedFileCount_zero_share": 0.385,
+    "installScriptPresent_share": 0.005,
+    "x1_nonzero_pairs": 2,
+    "baseline_level": {
+     "L1": 175,
+     "L2": 25
+    },
+    "deprecated_new": 4,
+    "published_new_min": "2011-10-19T01:33:48.810Z",
+    "published_new_max": "2026-10-28T21:12:20.593Z",
+    "published_new_year": {
+     "2011": 1,
+     "2014": 5,
+     "2015": 5,
+     "2016": 6,
+     "2017": 14,
+     "2018": 8,
+     "2019": 11,
+     "2020": 16,
+     "2021": 15,
+     "2022": 12,
+     "2023": 18,
+     "2024": 16,
+     "2025": 20,
+     "2026": 53
+    },
+    "feature_range": {
+     "installScriptPresent": [
+      0.0,
+      1.0
+     ],
+     "installScriptAdded": [
+      0.0,
+      0.0
+     ],
+     "scriptEntryAdded": [
+      0.0,
+      1.0
+     ],
+     "newDependencyAdded": [
+      0.0,
+      1.0
+     ],
+     "newDependencyCount": [
+      0.0,
+      4.0
+     ],
+     "updateInterval": [
+      81.045,
+      7706705.713
+     ],
+     "obfChangedFileCount": [
+      0.0,
+      929.0
+     ],
+     "obfHexIdentRatioChange": [
+      0.0,
+      0.0003228296469434
+     ],
+     "obfHexIdentRatioChangedCode": [
+      0.0,
+      0.6890483198430218
+     ],
+     "obfHexNumberRatioChange": [
+      -0.7055912914398812,
+      0.25
+     ],
+     "obfHexNumberRatioChangedCode": [
+      0.0,
+      1.0
+     ],
+     "obfBracketAccessRatioChange": [
+      -0.0478395061728395,
+      0.5
+     ],
+     "obfBracketAccessRatioChangedCode": [
+      0.0,
+      1.0
+     ],
+     "obfEscapeDensityChange": [
+      -0.0020511563269915,
+      0.2756833679461398
+     ],
+     "obfEscapeDensityChangedCode": [
+      0.0,
+      0.6366933783213834
+     ],
+     "obfShortIdentRatioChange": [
+      -0.5227272727272727,
+      0.1695046439628483
+     ],
+     "obfShortIdentRatioChangedCode": [
+      0.0,
+      0.7821550918716911
+     ],
+     "obfMeanIdentLengthChange": [
+      -0.9676797945205476,
+      1.5088057216660324
+     ],
+     "obfMeanIdentLengthChangedCode": [
+      2.253192151977577,
+      12.95890410958904
+     ],
+     "obfWhitespaceRatioChange": [
+      -0.1102992277882486,
+      0.1047616735311864
+     ],
+     "obfWhitespaceRatioChangedCode": [
+      0.0005030570389288,
+      0.3964795844755446
+     ],
+     "installHookNewProgramCount": [
+      0.0,
+      0.0
+     ],
+     "installHookArgsChanged": [
+      0.0,
+      0.0
+     ],
+     "installHookRefFileChanged": [
+      0.0,
+      0.0
+     ],
+     "installHookNewExternalExecCount": [
+      0.0,
+      0.0
+     ],
+     "addedProcExecCallCount": [
+      0.0,
+      0.0
+     ],
+     "addedNetworkCallCount": [
+      0.0,
+      2.0
+     ]
+    },
+    "negative_values_in_nonchange_features": []
+   }
+  }
+ },
+ "normal_check_validation": {
+  "kept_with_mal_or_ossf_hit": 0,
+  "kept_with_ghsa_malicious": 0,
+  "kept_with_added_dep_malicious": 0,
+  "kept_with_strong_marker": 0,
+  "kept_with_hook_flag": 0,
+  "kept_with_any_ghsa_record_only": 16,
+  "kept_with_weak_marker_record_only": 59,
+  "kept_deprecated_record_only": 10,
+  "kept_with_changed_install_hook_record_only": 2
+ },
+ "trial_overlap": {
+  "trial_kept_pairs": 53,
+  "same_pair_kept_now": 6,
+  "same_package_kept_now": 6,
+  "trial_pairs_attempted_now": 7
+ },
+ "scope_pairs_max": 3
+}

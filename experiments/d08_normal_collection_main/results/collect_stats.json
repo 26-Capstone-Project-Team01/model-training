@@ -1,0 +1,45 @@
+{
+ "pool": 23425,
+ "examined_pass1": 4327,
+ "examined_pass2": 480,
+ "packument_failed": 0,
+ "stage2_attempts": 2992,
+ "index_seconds": 25.6,
+ "stage1_candidates": {
+  "A": 12748,
+  "B": 4471,
+  "C": 913,
+  "D": 216232
+ },
+ "pass1_end": {
+  "A": 0,
+  "B": 200,
+  "C": 50,
+  "D": 0
+ },
+ "pass1_attempts": 2589,
+ "picked": {
+  "A": 200,
+  "B": 200,
+  "C": 50,
+  "D": 200
+ },
+ "targets": {
+  "A": 200,
+  "B": 200,
+  "C": 50,
+  "D": 200
+ },
+ "http_calls": 13334,
+ "http_bytes": 7337943575,
+ "http_seconds": 2337.8,
+ "wall_seconds": 5413.4,
+ "finished_at_utc": "2026-11-30T06:44:35Z",
+ "outcomes": {
+  "excluded": 19,
+  "group_changed": 2318,
+  "held": 4,
+  "kept": 650,
+  "stage2_error": 1
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "frozen_at_utc": "2026-11-30T06:50:00Z",
+ "collection_started_utc": "2026-11-30T05:14:22Z",
+ "collection_finished_utc": "2026-11-30T06:44:35Z",
+ "pairs_csv_sha256": "5a8c8b9f073dbfaa681060c38de2a13a0d467952648b2a3756d3bff7d1d40ddd",
+ "attempts_all_csv_sha256": "c4626fff74fbf31db6aaf4c56cc494fb61ccfa0a913acbba2e51a4c033bb5ab4",
+ "pool_csv_sha256": "36637f0fb837a831a5e5d33d3332da5990e6cf8a71d196bfed6a2a6c2a1ae29b",
+ "collect_code_sha256": "e8ef76d0fa9d3ec406610f8cce3fe300e64de68e2b065f21d5b47c872130dfa9",
+ "config_sha256": "d1b958f2c2cef7f1037bc50e2813465d5e854a98001da11c5b5ed4f7e8f82b29",
+ "plan_commit": "e9a4ffc189a674a60fee47156bd53a946ce7116e",
+ "kept_by_group": {
+  "A": 200,
+  "B": 200,
+  "C": 50,
+  "D": 200
+ },
+ "note": "No model score was computed before this freeze. Later evaluation must check pairs_csv_sha256."
+}
