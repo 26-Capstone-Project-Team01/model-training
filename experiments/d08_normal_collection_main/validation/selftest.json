@@ -1,0 +1,14 @@
+{
+ "groups": true,
+ "mal_versions_list_only": true,
+ "mal_whole_package": true,
+ "ghsa_range": true,
+ "ghsa_summary_rule": true,
+ "markers": true,
+ "markers_clean": true,
+ "hook_flags": true,
+ "hook_unchanged_ignored": true,
+ "deprecation": true,
+ "rng_stable": true,
+ "same": true
+}

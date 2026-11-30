@@ -1,0 +1,4 @@
+# Python 3.13.18
+requests==2.34.2
+semver==3.2.0
+# depbee-analyzer d56738c (src exported with git archive), npm-malware-package-pairs 4eee000 (baseline_rule.py imported by path)
