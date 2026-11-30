@@ -1,0 +1,4 @@
+# Python 3.13.18
+requests==2.34.2
+semver==3.2.0
+# depbee-analyzer (path import, not installed): main 871b26f

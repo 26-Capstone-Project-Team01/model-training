@@ -1,0 +1,10 @@
+{
+ "python": "3.13.18", "requests": "2.34.2", "semver": "3.2.0",
+ "data_repository": "26-Capstone-Project-Team01/npm-malware-package-pairs", "data_repository_commit": "4eee000f33ade25cb72361f2350749c9bf7bf23f",
+ "reused_code": ["derived/package_json_features/sample_benign_pairs.py (SEARCH_QUERIES)", "derived/pairs/baseline_rule.py (fetch_slice, select_baseline, OsvMalIndex)"],
+ "analyzer_repository": "26-Capstone-Project-Team01/depbee-analyzer", "analyzer_commit": "871b26f6bd059a76c5377a78a35b2f0e99824fe3", "analyzer_extractors": ["PackageJsonExtractor", "ObfuscationExtractor"],
+ "osv_dump": {"url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip", "bytes": 222689687, "sha256": "786765d8d532c52b4d13343c751fe216ce841a252097ad9e156caf7e893d06f5", "downloaded_utc": "2026-11-29T12:19:41Z"},
+ "registry": "https://registry.npmjs.org", "collected_utc": "2026-11-29T12:24Z-12:33Z", "seed": 20261130, "per_group_target": 15, "max_packages": 600,
+ "not_available": ["GitHub Advisory API (blocked by this environment's network policy)"],
+ "not_stored": ["tarballs and unpacked sources (never written to the repository)", "packument slice cache (regenerable)"]
+}

@@ -1,0 +1,49 @@
+{
+ "pool": 6105,
+ "excluded_known_packages": 5158,
+ "packages_examined": 600,
+ "packument_failed": 0,
+ "stage1_candidates_by_group": {
+  "C": 171,
+  "B": 1110,
+  "A": 2281,
+  "D": 40625
+ },
+ "packages_with_any_candidate": 570,
+ "stage2_attempted": 291,
+ "stage2_failed": 0,
+ "stage2_group_changed": 249,
+ "osv_mal_hits": 0,
+ "picked_by_group": {
+  "C": 8,
+  "B": 15,
+  "A": 15,
+  "D": 15
+ },
+ "http_calls": 1509,
+ "http_bytes": 958005201,
+ "http_seconds": 184.6,
+ "osv_index_seconds": 10.2,
+ "wall_seconds": 469.5,
+ "seed": 20261130,
+ "per_group_target": 15,
+ "collected_at_utc": "2026-11-29T12:32:47Z",
+ "stage2_confirmation_by_meta_group": {
+  "C": {
+   "attempted": 168,
+   "same_group": 8
+  },
+  "B": {
+   "attempted": 104,
+   "same_group": 15
+  },
+  "A": {
+   "attempted": 11,
+   "same_group": 11
+  },
+  "D": {
+   "attempted": 8,
+   "same_group": 8
+  }
+ }
+}
