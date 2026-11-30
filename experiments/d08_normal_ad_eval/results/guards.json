@@ -1,0 +1,6 @@
+{
+ "G1_encoding_rescores_final_calibration_bitwise": true,
+ "G2_R0_equals_stored_final_thresholds_bitwise": true,
+ "G3_pairs_sha256": true,
+ "G3_model_columns_present": true
+}

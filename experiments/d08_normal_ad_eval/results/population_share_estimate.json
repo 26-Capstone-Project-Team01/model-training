@@ -1,0 +1,19 @@
+{
+ "stage1_meta_candidates": {
+  "A": 12748,
+  "B": 4471,
+  "C": 913,
+  "D": 216232
+ },
+ "confirmation_rate": {
+  "B": 0.11778563015312132,
+  "C": 0.05611672278338945
+ },
+ "estimated_share": {
+  "B": 0.002247015550232141,
+  "C": 0.00021861108319210532,
+  "A": 0.058071057978609196,
+  "D": 0.9394633153879666
+ },
+ "note": "version-level shares among stage-1 candidates of the 4,327 Pass-1 packages (popular-package pool; packages with many versions weigh more). Rough estimate, descriptive only."
+}
