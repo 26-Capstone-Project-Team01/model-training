@@ -15,3 +15,7 @@
 3. 서비스 형식 확인: `python -I -B code/verify_bundle.py --ws <ws> --exp <experiments> --depbee <depbee checkout> --out <file>`(DepBee 코드는 읽기만 함).
 4. X1 경로 비교: `python -I -B code/x1_path_parity.py --analyzer-src <depbee-analyzer d56738c src> --pairs ../d08_normal_collection_main/results/pairs.csv --out <new dir>`(registry에서 tarball을 받아 정적으로만 읽음).
 점수 계산에 쓰는 Feature 인코딩: bool 1/0, updateType은 pandas Categorical [major, minor, patch](서비스는 같은 위치 코드), 결측 NaN. CSV 실수는 `%.17g`, 읽을 때 `float_precision="round_trip"`.
+
+## 서비스 연동 확인 (2026-11-30)
+- depbee 작업 브랜치 `claude/sleepy-mayer-iyyvky`(`2f1a710`, main 미변경)에 이 번들과 X1 추출(tarball package.json, 분석기 PR #17 `d56738c`)을 연동했다.
+- `code/service_e2e.py` → `service_e2e/`: 실제 npm registry에서 정상 A~D 40쌍(그룹당 10)을 depbee `check_package`로 검사해 비교 기준 버전·모델 feature 27개·점수(비트)·판정이 학습과 40/40 같음을 확인했다. 위험 판정 16쌍은 모두 B·C 그룹(C1 조건).

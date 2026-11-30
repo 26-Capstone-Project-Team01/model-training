@@ -1,0 +1,20 @@
+{
+ "pairs": 40,
+ "scored": 40,
+ "status_counts": {
+  "not_flagged": 24,
+  "flagged": 16
+ },
+ "baseline_same": 40,
+ "features_equal": 40,
+ "scores_equal_bitwise": 40,
+ "decisions_equal": 40,
+ "flagged_by_group": {
+  "B": 9,
+  "C": 7
+ },
+ "x1_warnings": 0,
+ "model_id": "D08-G2g-B27-R0-T05-S20261109",
+ "threshold": 0.04010378031560165,
+ "median_seconds": 0.7
+}
