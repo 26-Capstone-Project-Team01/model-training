@@ -1,0 +1,139 @@
+{
+ "bands": {
+  "A-R0@3%": "extended",
+  "A-R1@3%": "extended",
+  "A-R2@3%": "recommended",
+  "B-R0@3%": "recommended",
+  "B-R1@3%": "recommended",
+  "B-R2@3%": "recommended",
+  "A-R0@5%": "over_5pct",
+  "A-R1@5%": "over_5pct",
+  "A-R2@5%": "extended",
+  "B-R0@5%": "extended",
+  "B-R1@5%": "extended",
+  "B-R2@5%": "recommended"
+ },
+ "recommended_band_ranking_steps": [
+  {
+   "macro14_tie_set": [
+    "B-R0@3%",
+    "B-R2@5%"
+   ]
+  },
+  {
+   "recall_tie_set": [
+    "B-R0@3%",
+    "B-R2@5%"
+   ]
+  },
+  {
+   "stability_order": [
+    "B-R2@5%",
+    "B-R0@3%"
+   ]
+  }
+ ],
+ "recommended_band_best": "B-R2@5%",
+ "extended_band_checks": {
+  "A-R0@3%": {
+   "macro14_gain": 0.009709427059201192,
+   "macro14_gain_ge_5pp": false,
+   "macro12_gain": 0.07799433156906788,
+   "macro12_improves": true,
+   "recall_gain": 0.004858531008859579,
+   "recall_not_lower": true,
+   "fpr_max": 0.04187058183795541,
+   "fpr_max_le_5pct": true,
+   "hb_fpr_gain": 0.028033472803347295,
+   "hb_gain_lt_5pp": true,
+   "qualifies": false
+  },
+  "A-R1@3%": {
+   "macro14_gain": -0.008503149209565297,
+   "macro14_gain_ge_5pp": false,
+   "macro12_gain": 0.07341299258884049,
+   "macro12_improves": true,
+   "recall_gain": 0.004258359531294609,
+   "recall_not_lower": true,
+   "fpr_max": 0.03915171288743882,
+   "fpr_max_le_5pct": true,
+   "hb_fpr_gain": 0.021338912133891233,
+   "hb_gain_lt_5pp": true,
+   "qualifies": false
+  },
+  "A-R2@5%": {
+   "macro14_gain": 0.02665195729908676,
+   "macro14_gain_ge_5pp": false,
+   "macro12_gain": 0.08942728351560103,
+   "macro12_improves": true,
+   "recall_gain": 0.005830237210631695,
+   "recall_not_lower": true,
+   "fpr_max": 0.04567699836867863,
+   "fpr_max_le_5pct": true,
+   "hb_fpr_gain": 0.03556485355648535,
+   "hb_gain_lt_5pp": true,
+   "qualifies": false
+  },
+  "B-R0@5%": {
+   "macro14_gain": 0.05886825835798648,
+   "macro14_gain_ge_5pp": true,
+   "macro12_gain": 0.06867963475098415,
+   "macro12_improves": true,
+   "recall_gain": 0.007002000571591838,
+   "recall_not_lower": true,
+   "fpr_max": 0.03643284393692224,
+   "fpr_max_le_5pct": true,
+   "hb_fpr_gain": 0.01213389121338912,
+   "hb_gain_lt_5pp": true,
+   "qualifies": true
+  },
+  "B-R1@5%": {
+   "macro14_gain": 0.04890616683098914,
+   "macro14_gain_ge_5pp": false,
+   "macro12_gain": 0.057057194636153996,
+   "macro12_improves": true,
+   "recall_gain": 0.00585881680480127,
+   "recall_not_lower": true,
+   "fpr_max": 0.03643284393692224,
+   "fpr_max_le_5pct": true,
+   "hb_fpr_gain": 0.010041841004184093,
+   "hb_gain_lt_5pp": true,
+   "qualifies": false
+  }
+ },
+ "extended_qualifying": [
+  "B-R0@5%"
+ ],
+ "extended_ranking_steps": [
+  {
+   "macro14_tie_set": [
+    "B-R0@5%"
+   ]
+  },
+  {
+   "recall_tie_set": [
+    "B-R0@5%"
+   ]
+  },
+  {
+   "stability_order": [
+    "B-R0@5%"
+   ]
+  }
+ ],
+ "selected_operating_point": "B-R0@5%",
+ "zero_campaign_seed_cells": {
+  "A-R0@3%": 23,
+  "A-R1@3%": 26,
+  "A-R2@3%": 34,
+  "B-R0@3%": 27,
+  "B-R1@3%": 30,
+  "B-R2@3%": 36,
+  "A-R0@5%": 13,
+  "A-R1@5%": 15,
+  "A-R2@5%": 22,
+  "B-R0@5%": 19,
+  "B-R1@5%": 20,
+  "B-R2@5%": 26
+ }
+}
