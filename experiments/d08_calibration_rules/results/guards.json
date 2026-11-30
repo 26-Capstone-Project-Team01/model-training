@@ -1,0 +1,5 @@
+{
+ "R0_equals_stored_thresholds_bitwise": true,
+ "json_roundtrip_reproduces_cal_fp": true,
+ "csv_roundtrip_equals_json": true
+}

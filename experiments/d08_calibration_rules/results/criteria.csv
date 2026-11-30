@@ -1,0 +1,7 @@
+model,rule,recall_change_vs_R0_mean,seeds_fpr_le_target,loss_le_1pp,fpr_ok_ge_8,technical_candidate
+A,R0,0,0,True,False,False
+A,R1,-0.00060017147756502576,2,True,False,False
+A,R2,-0.0097742212060588744,10,True,True,True
+B,R0,0,9,True,True,True
+B,R1,-0.0024006859102600809,10,True,True,True
+B,R2,-0.0080880251500428657,10,True,True,True
