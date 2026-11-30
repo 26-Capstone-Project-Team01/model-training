@@ -1,0 +1,14 @@
+{
+ "pairs": 650,
+ "ok": 650,
+ "x1_equal": 650,
+ "x1_diff_features": {},
+ "scripts_equal": 635,
+ "pj_diff_pairs": 2,
+ "pj_diff_features": {
+  "scriptEntryAdded": 1,
+  "installScriptPresent": 1
+ },
+ "stored_x1_reproduced": 650,
+ "x1_diff_by_group": {}
+}

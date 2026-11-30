@@ -1,0 +1,7 @@
+{
+ "bundle_model_sha256_equals_lock": true,
+ "bundle_threshold_equals_stored_bitwise": true,
+ "train_test_disjoint": true,
+ "scores_equal_stored_stageB_bitwise": true,
+ "metrics_equal_stored_stageB": true
+}

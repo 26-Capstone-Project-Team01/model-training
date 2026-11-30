@@ -1,0 +1,217 @@
+{
+ "model_file": "model.txt",
+ "model_sha256": "63602caaef2d6fcedd5123643b7ec986798a8187706add713d3c5646695eda57",
+ "source_model": "experiments/d08_seed10_stability/stageA/models/B_no_interval27__seed20261109.txt",
+ "source_lock_sha256": "15f660e9e39cfe17db614cc2302131b3229d1ad6998a6b66661fbe44ce5ef280",
+ "lightgbm_version": "4.7.0",
+ "trees": 200,
+ "threshold": {
+  "value": 0.04010378031560165,
+  "repr": "0.04010378031560165",
+  "hex": "0x1.4887b91cd8e7ap-5",
+  "rule": "R0 (PR #13 calibrate ML): k = floor(n t), threshold = nextafter(s_(k+1), +inf)",
+  "target_fpr": 0.05,
+  "n_final_calibration_normals": 460,
+  "k": 23,
+  "calibration_fp": 8,
+  "calibration_seed": 20261109,
+  "decision": "score >= threshold",
+  "equal_to": "thresholds.json (stage final) bitwise; R1 at 5% gives the same value (score ties)"
+ },
+ "features": [
+  {
+   "index": 0,
+   "name": "installScriptPresent",
+   "dtype": "bool -> 1/0",
+   "missing": "must be present",
+   "extractor": "package_json"
+  },
+  {
+   "index": 1,
+   "name": "installScriptAdded",
+   "dtype": "bool -> 1/0",
+   "missing": "must be present",
+   "extractor": "package_json"
+  },
+  {
+   "index": 2,
+   "name": "scriptEntryAdded",
+   "dtype": "bool -> 1/0",
+   "missing": "must be present",
+   "extractor": "package_json"
+  },
+  {
+   "index": 3,
+   "name": "newDependencyAdded",
+   "dtype": "bool -> 1/0",
+   "missing": "must be present",
+   "extractor": "package_json"
+  },
+  {
+   "index": 4,
+   "name": "newDependencyCount",
+   "dtype": "float",
+   "missing": "must be present",
+   "extractor": "package_json"
+  },
+  {
+   "index": 5,
+   "name": "updateType",
+   "dtype": "categorical[major,minor,patch] (code = index)",
+   "missing": "must be present",
+   "extractor": "package_json"
+  },
+  {
+   "index": 6,
+   "name": "obfChangedFileCount",
+   "dtype": "float",
+   "missing": "must be present",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 7,
+   "name": "obfHexIdentRatioChange",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 8,
+   "name": "obfHexIdentRatioChangedCode",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 9,
+   "name": "obfHexNumberRatioChange",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 10,
+   "name": "obfHexNumberRatioChangedCode",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 11,
+   "name": "obfBracketAccessRatioChange",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 12,
+   "name": "obfBracketAccessRatioChangedCode",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 13,
+   "name": "obfEscapeDensityChange",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 14,
+   "name": "obfEscapeDensityChangedCode",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 15,
+   "name": "obfShortIdentRatioChange",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 16,
+   "name": "obfShortIdentRatioChangedCode",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 17,
+   "name": "obfMeanIdentLengthChange",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 18,
+   "name": "obfMeanIdentLengthChangedCode",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 19,
+   "name": "obfWhitespaceRatioChange",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 20,
+   "name": "obfWhitespaceRatioChangedCode",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "obfuscation"
+  },
+  {
+   "index": 21,
+   "name": "installHookNewProgramCount",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "code_context (X1)"
+  },
+  {
+   "index": 22,
+   "name": "installHookArgsChanged",
+   "dtype": "bool -> 1/0",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "code_context (X1)"
+  },
+  {
+   "index": 23,
+   "name": "installHookRefFileChanged",
+   "dtype": "bool -> 1/0",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "code_context (X1)"
+  },
+  {
+   "index": 24,
+   "name": "installHookNewExternalExecCount",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "code_context (X1)"
+  },
+  {
+   "index": 25,
+   "name": "addedProcExecCallCount",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "code_context (X1)"
+  },
+  {
+   "index": 26,
+   "name": "addedNetworkCallCount",
+   "dtype": "float",
+   "missing": "NaN allowed (LightGBM missing value)",
+   "extractor": "code_context (X1)"
+  }
+ ],
+ "lightgbm_missing_handling": {
+  "use_missing": true,
+  "zero_as_missing": false
+ },
+ "selection": "experiments/d08_final_selection (B-R0@5%)"
+}

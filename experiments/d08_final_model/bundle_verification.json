@@ -1,0 +1,10 @@
+{
+ "predictor_loaded_with_manifest_guards": true,
+ "threshold_equals_manifest": true,
+ "feature_names_equal": true,
+ "test_scores_equal_bitwise": true,
+ "test_decisions_equal": true,
+ "ad_scores_equal_bitwise": true,
+ "n_test": 684,
+ "n_ad": 650
+}
