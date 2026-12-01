@@ -43,3 +43,32 @@ exp/d07-d08-attack-type-survey, exp/d08-full-model-compare(g2g-recovery가 main�
 ## 3. 정화와 브랜치의 관계
 `results/fn_analysis/d06_fn_samples.csv`는 main에서 갈라진 모든 브랜치(28개)에 같은 원문 사본이 있다. main의 현재 파일을 정화해도
 다른 브랜치·tag가 가리키는 commit에는 원문이 남는다. 브랜치 삭제나 tag 보존 역시 history에서 원문을 지우지 않는다.
+
+## 4. 최종 분류 (2026-12-01 재확인, 삭제·tag 생성은 하지 않음)
+원격 브랜치 30개(main 포함), tag 0개. 1절 표의 20개 HEAD SHA는 2026-11-29 기록과 모두 같다. 포함 관계는 GitHub compare(`base...head`)로 다시 확인했다.
+
+**A. 삭제 가능(내용이 다른 브랜치에 모두 있음) – 19개**
+`exp/d06-alt-models`, `exp/d06-es-dependency`, `exp/d06-final-compare`, `exp/d06-full35-compare`, `exp/d06-gs24-followup`, `exp/d06-hb-typewise`, `exp/d06-mgv-hpo`,
+`exp/d06-test-eval`, `exp/d06-test-eval-prep`, `exp/d06-test-followup`, `exp/d06-test674-dev`, `exp/d06-x1-blend-a`, `exp/d06-x1-candidate-analysis`, `exp/d06-x1-cause-analysis`,
+`exp/d06-x1-extraction`, `exp/d06-x1-fair-compare`, `exp/d06-x2-feasibility`, `exp/d06-x3-design`, `exp/d06-x4-rel-update`
+- 모두 `exp/d06-x3-test-final`(`df491c1`)의 조상이다(compare: behind 0). 그 브랜치를 보존하는 동안 commit은 사라지지 않는다.
+- 2절 결정대로 `archive/<브랜치명>` tag를 만든 뒤 삭제한다. 브랜치 이름 링크(노션 등)를 먼저 tag 또는 보존 브랜치 링크로 고친다.
+
+**B. tag를 만든 뒤에만 삭제 가능 – 1개**
+- `claude/busy-heisenberg-u3j88n`(`49a92b6`): main에서 32 commit 전에 갈라진 고유 commit 1개(D05-E00 candidate B·pre-fix baseline 모델, 분석, 분할 파일)가 다른 어느 브랜치에도 없다. `archive/claude/busy-heisenberg-u3j88n` tag 생성이 삭제의 전제 조건이다.
+
+**C. 보존 – 10개**
+| 브랜치 | 이유 |
+|---|---|
+| `main` | 기본 브랜치 |
+| `exp/d06-x3-test-final` | D06 최종 결과, A의 19개 브랜치 commit을 모두 포함 |
+| `exp/d06-w1-component-weight` | 열린 PR #14 |
+| `exp/blend-a-integration-check` | 열린 PR #16 |
+| `fix/sanitize-d06-fn-samples` | 열린 PR #17(정화, 병합 전) |
+| `exp/d07-d08-attack-type-survey` | 고유 commit 1개(D07/D08 공격 유형 조사) |
+| `exp/d08-g2f-group-leakage` | 고유 commit 1개(G2f 60-run 누출 검증) |
+| `exp/d08-g2f-final-test` | 고유 commit 1개(G2f 최종 12모델·Test 1회) |
+| `exp/d08-full-model-compare` | `exp/d08-g2g-recovery`에 모두 포함되지만 그 브랜치가 main에 반영되기 전까지 유지(반영 후 A로 옮길 수 있음) |
+| `exp/d08-g2g-recovery` | D08 최종 모델·선정·정상 데이터·연동 기록. main 반영(별도 PR)은 미정 |
+
+**남은 결정**: (1) 노션 등 외부 링크 수정 후 A·B의 `archive/` tag 생성과 삭제 실행, (2) `exp/d08-g2g-recovery`의 main 반영 여부(반영하면 `exp/d08-full-model-compare`도 A로 이동 가능).

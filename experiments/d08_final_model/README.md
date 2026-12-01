@@ -19,3 +19,4 @@
 ## 서비스 연동 확인 (2026-11-30)
 - depbee 작업 브랜치 `claude/sleepy-mayer-iyyvky`(`2f1a710`, main 미변경)에 이 번들과 X1 추출(tarball package.json, 분석기 PR #17 `d56738c`)을 연동했다.
 - `code/service_e2e.py` → `service_e2e/`: 실제 npm registry에서 정상 A~D 40쌍(그룹당 10)을 depbee `check_package`로 검사해 비교 기준 버전·모델 feature 27개·점수(비트)·판정이 학습과 40/40 같음을 확인했다. 위험 판정 16쌍은 모두 B·C 그룹(C1 조건).
+- 2026-12-01: 분석기 PR #17이 main(`453d6b5`, tree = `d56738c`)에 병합되어 depbee 작업 브랜치의 고정 커밋을 `453d6b5`로 바꿨다(`93c8006`). 전체 테스트와 실제 패키지 40쌍 확인을 다시 실행해 같은 결과를 얻었다. depbee PR: https://github.com/26-Capstone-Project-Team01/depbee/pull/64
