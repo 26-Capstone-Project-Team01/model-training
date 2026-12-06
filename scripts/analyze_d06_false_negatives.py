@@ -20,6 +20,8 @@
 - --data-clone <npm-malware-package-pairs 클론>: 고정 커밋(data/SOURCE.json)의 derived/pairs/malicious_pair_groups.csv를
   git show로만 읽어 pair별 공격 흔적(addedInstallHooks, addedDependencies, changedJsFileCount, largestChangedJsSha1)을 붙인다.
   작업 트리·레지스트리의 현재 상태는 읽지 않는다.
+  addedInstallHooks는 읽는 즉시 sanitize_d06_fn_samples.sanitise()로 정화한다(훅 항목 '<key>=<명령>' -> '<key>=<redacted sha1:16자>').
+  CSV·md 어디에도 악성 설치 훅 명령 원문을 쓰지 않으며, 같은 명령은 같은 태그라 비교·집계는 그대로다.
 
 출력(results/fn_analysis/)
 - d06_fn_performance_cv.csv: 운영점 x 모델 x {fold 0/1/2, fold 평균, 전체 합산} 성능(무작위 정상·hard benign FPR 분리)
@@ -47,6 +49,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import eval_d06_type_fpr_matched as ev  # noqa: E402  (train.csv 검사·유형 정의·임계값 규약을 그대로 재사용)
+import sanitize_d06_fn_samples as san  # noqa: E402  (설치 훅 원문 정화, G2f와 같은 규칙)
 
 BASE_DIR = ev.BASE_DIR
 DIAG01_PRED_PATH = ev.DIAG01_PRED_PATH
@@ -93,7 +96,9 @@ def load_pair_groups(clone: Path) -> pd.DataFrame:
         capture_output=True, check=True,
     ).stdout
     groups = pd.read_csv(io.BytesIO(data), dtype=str, keep_default_na=False)
-    return groups[PAIR + ["addedInstallHooks", "addedDependencies", "changedJsFileCount", "largestChangedJsSha1"]]
+    groups = groups[PAIR + ["addedInstallHooks", "addedDependencies", "changedJsFileCount", "largestChangedJsSha1"]].copy()
+    groups["addedInstallHooks"] = groups["addedInstallHooks"].map(san.sanitise)  # 원문을 메모리 밖으로 내보내지 않는다
+    return groups
 
 
 def load_frame(clone: Path) -> pd.DataFrame:
